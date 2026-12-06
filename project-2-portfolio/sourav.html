@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-accent="teal">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sourav Kumar — Group 6 Portfolio | Galgotias University B.Tech CSE</title>
+  <meta name="description" content="Personal portfolio of Sourav Kumar (26SCSE1010504), B.Tech CSE 1st Year (2026) at Galgotias University, Greater Noida. Focus: Front-End Web Engineering, Responsive UI & JavaScript Logic." />
+  <script>
+    (function () {
+      var t = localStorage.getItem("g6_portfolio_theme") || "light";
+      var a = localStorage.getItem("g6_portfolio_accent") || "teal";
+      document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.setAttribute("data-accent", a);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-default-accent="teal">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+  <!-- Shared Responsive Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top site-navbar" aria-label="Primary navigation">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="assets/logo-g6.svg" alt="Group 6 emblem" width="34" height="34" />
+        <span>Group 6 <span class="text-muted-custom fw-normal">| CSE &rsquo;26</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Academic</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Members (4)
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="index.html">1. Chandan Kumar (26SCSE1010422)</a></li>
+              <li><a class="dropdown-item active" href="sourav.html">2. Sourav Kumar (26SCSE1010504)</a></li>
+              <li><a class="dropdown-item" href="shristi.html">3. Shristi Singh (26SCSE1010382)</a></li>
+              <li><a class="dropdown-item" href="jatin.html">4. Jatin Sharma (26SCSE1010XXX)</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-2 flex-wrap no-print">
+          <div class="accent-picker" role="group" aria-label="Accent color theme">
+            <button type="button" class="accent-dot" data-set-accent="cobalt" title="Cobalt Blue" aria-label="Cobalt accent"></button>
+            <button type="button" class="accent-dot" data-set-accent="teal" title="Ocean Teal" aria-label="Teal accent"></button>
+            <button type="button" class="accent-dot" data-set-accent="violet" title="Indigo Violet" aria-label="Violet accent"></button>
+            <button type="button" class="accent-dot" data-set-accent="emerald" title="Forest Emerald" aria-label="Emerald accent"></button>
+          </div>
+          <button type="button" id="themeToggleBtn" class="theme-toggle-btn">
+            <i id="themeToggleIcon" class="bi bi-moon-stars-fill" aria-hidden="true"></i>
+            <span id="themeToggleLabel">Dark</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Shared Team Switcher Bar -->
+  <div class="team-switcher-bar" role="navigation" aria-label="Group 6 Team Switcher">
+    <div class="container">
+      <div class="team-switcher-scroll">
+        <a href="index.html" class="team-pill">
+          <img src="assets/chandan-avatar.svg" alt="" class="team-pill-avatar" />
+          <span class="team-pill-meta">
+            <span class="team-pill-name">Chandan Kumar</span>
+            <span class="team-pill-id">26SCSE1010422 · Systems &amp; C</span>
+          </span>
+        </a>
+        <a href="sourav.html" class="team-pill active" aria-current="page">
+          <img src="assets/sourav-avatar.svg" alt="" class="team-pill-avatar" />
+          <span class="team-pill-meta">
+            <span class="team-pill-name">Sourav Kumar</span>
+            <span class="team-pill-id">26SCSE1010504 · Front-End UI</span>
+          </span>
+        </a>
+        <a href="shristi.html" class="team-pill">
+          <img src="assets/shristi-avatar.svg" alt="" class="team-pill-avatar" />
+          <span class="team-pill-meta">
+            <span class="team-pill-name">Shristi Singh</span>
+            <span class="team-pill-id">26SCSE1010382 · CAD &amp; Algo</span>
+          </span>
+        </a>
+        <a href="jatin.html" class="team-pill">
+          <img src="assets/jatin-avatar.svg" alt="" class="team-pill-avatar" />
+          <span class="team-pill-meta">
+            <span class="team-pill-name">Jatin Sharma</span>
+            <span class="team-pill-id">26SCSE1010XXX · Networks</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- Hero Section -->
+    <header class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-8">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+              <span class="hero-badge">
+                <i class="bi bi-code-slash" aria-hidden="true"></i>
+                Member 2 of 4 · Group 6
+              </span>
+              <span class="tech-tag">L&amp;T EduTech · IT World Essentials (Set 3, Project 2)</span>
+            </div>
+
+            <h1 class="hero-title mb-3">Sourav Kumar</h1>
+            <p class="hero-lead mb-4">
+              First-year <strong>B.Tech Computer Science &amp; Engineering</strong> student at
+              <strong>Galgotias University, Greater Noida</strong> (Batch 2026), specializing in
+              <strong>Front-End Web Engineering, Responsive UI &amp; JavaScript Logic</strong>.
+            </p>
+
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-4">
+              <div class="enrollment-pill">
+                <i class="bi bi-person-badge text-accent" aria-hidden="true"></i>
+                <span class="text-muted-custom">Enrollment:</span>
+                <strong id="souravEnrollment" class="enrollment-code">26SCSE1010504</strong>
+                <button type="button" class="btn btn-sm btn-link p-0 ms-1 text-decoration-none" data-copy-enrollment="26SCSE1010504" data-copy-target="#souravEnrollment" aria-label="Copy enrollment number">
+                  <i class="bi bi-clipboard"></i>
+                </button>
+              </div>
+              <div class="enrollment-pill">
+                <i class="bi bi-geo-alt text-accent" aria-hidden="true"></i>
+                <span>Greater Noida, UP</span>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2 no-print">
+              <a href="#projects" class="btn btn-accent px-4 py-2">
+                <i class="bi bi-window-sidebar me-2" aria-hidden="true"></i>Explore Projects
+              </a>
+              <a href="#contact" class="btn btn-outline-accent px-4 py-2">
+                <i class="bi bi-envelope me-2" aria-hidden="true"></i>Contact Sourav
+              </a>
+              <button type="button" class="btn btn-outline-secondary px-3 py-2" data-action="print-profile">
+                <i class="bi bi-printer me-1" aria-hidden="true"></i>Print Profile
+              </button>
+            </div>
+          </div>
+
+          <div class="col-lg-4 text-center">
+            <div class="avatar-frame">
+              <img src="assets/sourav-avatar.svg" alt="Illustrated portrait avatar of Sourav Kumar" />
+              <div class="avatar-status-chip">
+                <i class="bi bi-braces text-accent me-1" aria-hidden="true"></i>UI &amp; JavaScript
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Stats Strip -->
+        <div class="row g-3 mt-4 pt-2">
+          <div class="col-6 col-md-3">
+            <div class="stats-card">
+              <div class="stats-label">Primary Focus</div>
+              <div class="stats-value">Front-End &amp; JS Logic</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stats-card">
+              <div class="stats-label">Academic Cohort</div>
+              <div class="stats-value">1st Year · Joined 2026</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stats-card">
+              <div class="stats-label">Core Stack</div>
+              <div class="stats-value">HTML5, CSS3, BS5, ES6+</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stats-card">
+              <div class="stats-label">Group 6 Role</div>
+              <div class="stats-value">Interactivity &amp; Theme Lead</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section-block">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-6">
+            <span class="section-eyebrow">01 / Profile Summary</span>
+            <h2 class="section-heading mb-3">Crafting Responsive Interfaces with Clean Client Logic</h2>
+            <p class="text-secondary-custom">
+              As a first-year B.Tech CSE student at Galgotias University (joined 2026), I enjoy turning static wireframes into fluid, keyboard-accessible web applications. My focus lies in writing semantic HTML5, predictable CSS layouts with Flexbox and Grid, and modular vanilla JavaScript without heavy framework overhead.
+            </p>
+            <p class="text-secondary-custom mb-0">
+              Within Group 6&rsquo;s L&amp;T EduTech <em>IT World Essentials</em> portfolio project, I worked on the interactive theme persistence, skill-filtering UX, Bootstrap modal behavior, and client-side form validation.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="surface-card p-3 h-100">
+                  <div class="icon-box mb-3"><i class="bi bi-layout-wtf" aria-hidden="true"></i></div>
+                  <h3 class="h6 fw-bold">Responsive Grids</h3>
+                  <p class="small text-muted-custom mb-0">
+                    Mobile-first layouts using Bootstrap 5 breakpoints, CSS Grid, and fluid typography scales.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="surface-card p-3 h-100">
+                  <div class="icon-box mb-3"><i class="bi bi-filetype-js" aria-hidden="true"></i></div>
+                  <h3 class="h6 fw-bold">DOM &amp; State Logic</h3>
+                  <p class="small text-muted-custom mb-0">
+                    Event delegation, <code>localStorage</code> state synchronization, and clean form validation pipelines.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="surface-card p-3 h-100">
+                  <div class="icon-box mb-3"><i class="bi bi-universal-access-circle" aria-hidden="true"></i></div>
+                  <h3 class="h6 fw-bold">Accessible UI</h3>
+                  <p class="small text-muted-custom mb-0">
+                    ARIA labels, focus states, skip links, and high-contrast light/dark color palettes.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="surface-card p-3 h-100">
+                  <div class="icon-box mb-3"><i class="bi bi-palette2" aria-hidden="true"></i></div>
+                  <h3 class="h6 fw-bold">Design Tokens</h3>
+                  <p class="small text-muted-custom mb-0">
+                    CSS custom properties for instant theme switching and consistent spacing across multi-page sites.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-block section-alt">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+          <div>
+            <span class="section-eyebrow">02 / Technical Matrix</span>
+            <h2 class="section-heading mb-1">Skills &amp; Proficiency</h2>
+            <p class="text-muted-custom mb-0">Filter by discipline to explore front-end engineering and scripting strengths.</p>
+          </div>
+          <span id="skillsVisibleCount" class="tech-tag">Showing 6 of 6 skills</span>
+        </div>
+
+        <div id="skillsFilterGroup" class="d-flex flex-wrap gap-2 mb-4" role="group" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-skill-filter="all" aria-pressed="true">All Skills</button>
+          <button type="button" class="filter-btn" data-skill-filter="markup" aria-pressed="false">HTML &amp; CSS</button>
+          <button type="button" class="filter-btn" data-skill-filter="javascript" aria-pressed="false">JavaScript</button>
+          <button type="button" class="filter-btn" data-skill-filter="ui" aria-pressed="false">UI Frameworks</button>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="markup">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">Semantic HTML5 &amp; ARIA</h3>
+                <span class="project-category-badge">92%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Accessible landmarks, form semantics, media metadata, and clean document outlines.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="HTML5 proficiency" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 92%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="markup,ui">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">CSS3, Flexbox &amp; Grid</h3>
+                <span class="project-category-badge">89%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Custom properties, responsive media queries, transitions, and print stylesheets.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="CSS3 proficiency" aria-valuenow="89" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 89%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="javascript">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">Vanilla JavaScript (ES6+)</h3>
+                <span class="project-category-badge">86%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">DOM manipulation, dataset APIs, regex validation, timers, and Web Storage API.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="JavaScript proficiency" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 86%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="ui">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">Bootstrap 5 Components</h3>
+                <span class="project-category-badge">90%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Responsive navbars, modals, utility classes, and theme variable customization.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="Bootstrap 5 proficiency" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 90%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="javascript,ui">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">Interactive Form UX</h3>
+                <span class="project-category-badge">84%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Real-time field feedback, live character counters, and accessible error announcements.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="Form UX proficiency" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 84%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="javascript">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">Browser DevTools &amp; Git</h3>
+                <span class="project-category-badge">80%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Responsive viewport testing, DOM/CSS inspection, and collaborative Git workflows.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="DevTools proficiency" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p id="skillsEmptyState" class="text-muted-custom mt-3 d-none">No skills match the selected category.</p>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-block">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+          <div>
+            <span class="section-eyebrow">03 / Front-End Showcase</span>
+            <h2 class="section-heading mb-1">Featured Projects</h2>
+            <p class="text-muted-custom mb-0">Click any project card to inspect implementation architecture and UI decisions.</p>
+          </div>
+          <span id="projectsVisibleCount" class="tech-tag">Showing 4 of 4 projects</span>
+        </div>
+
+        <div id="projectsFilterGroup" class="d-flex flex-wrap gap-2 mb-4" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-project-filter="all" aria-pressed="true">All Projects</button>
+          <button type="button" class="filter-btn" data-project-filter="ui" aria-pressed="false">Responsive UI</button>
+          <button type="button" class="filter-btn" data-project-filter="js-app" aria-pressed="false">JS Logic</button>
+        </div>
+
+        <div class="row g-4">
+          <!-- Project 1 -->
+          <div class="col-md-6 project-item" data-project-category="ui">
+            <article class="surface-card interactive-card p-4 h-100 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+                <span class="project-category-badge">Responsive UI</span>
+                <span class="small text-muted-custom font-mono">Sem 1 · 2026</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Campus Timetable &amp; Event Planner UI</h3>
+              <p class="text-secondary-custom small mb-3 flex-grow-1">
+                Mobile-first weekly schedule dashboard built with CSS Grid and Bootstrap cards allowing B.Tech students to filter lectures and lab slots.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS Grid</span>
+                <span class="tech-tag">Bootstrap 5</span>
+                <span class="tech-tag">Day Filter</span>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  class="btn btn-outline-accent btn-sm"
+                  data-project-trigger
+                  data-title="Campus Timetable &amp; Event Planner UI"
+                  data-category="Responsive UI"
+                  data-term="B.Tech CSE Sem 1 · 2026"
+                  data-summary="A responsive class and club-event schedule interface tailored for first-year Galgotias University students on phones and laptops."
+                  data-problem="PDF timetables are hard to read on mobile screens and don't let students isolate today's labs quickly."
+                  data-approach="Structured day-by-day schedule cards using Bootstrap grid columns and a lightweight JS day-selector pill bar."
+                  data-outcome="Cut scrolling on 375px viewports by 60% and kept lab room codes visible at a glance."
+                  data-tech="HTML5, CSS3 Grid, Bootstrap 5, Vanilla JS"
+                  data-highlights="Zero horizontal overflow across 320px to 1440px screens|Instant 'Today' highlight pill|Clean print view for offline notebook reference">
+                  <i class="bi bi-arrows-fullscreen me-1" aria-hidden="true"></i>View Details
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-md-6 project-item" data-project-category="js-app">
+            <article class="surface-card interactive-card p-4 h-100 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+                <span class="project-category-badge">JS Logic</span>
+                <span class="small text-muted-custom font-mono">Sem 1 · 2026</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Interactive CSE Flashcard &amp; Quiz Engine</h3>
+              <p class="text-secondary-custom small mb-3 flex-grow-1">
+                Vanilla JavaScript study app for C syntax and web fundamentals with timed questions, instant answer feedback, and local high-score tracking.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-tag">JavaScript ES6</span>
+                <span class="tech-tag">localStorage</span>
+                <span class="tech-tag">DOM State</span>
+                <span class="tech-tag">Timer API</span>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  class="btn btn-outline-accent btn-sm"
+                  data-project-trigger
+                  data-title="Interactive CSE Flashcard &amp; Quiz Engine"
+                  data-category="JavaScript Logic"
+                  data-term="Independent Study · 2026"
+                  data-summary="Client-side quiz runner that shuffles question banks, tracks streak accuracy, and persists personal best scores in browser storage."
+                  data-problem="Passive reading before unit quizzes makes it difficult to spot weak concepts early."
+                  data-approach="Wrote a pure-JS state machine managing question index, countdown timer, review explanations, and localStorage persistence."
+                  data-outcome="Used by Group 6 classmates to revise IT World Essentials MCQs with immediate topic-by-topic breakdowns."
+                  data-tech="Vanilla JS, Fisher-Yates Shuffle, localStorage, Bootstrap Progress"
+                  data-highlights="Randomized option order on every attempt|Keyboard shortcut support (1-4 keys) for fast practice|Persistent accuracy summary per topic">
+                  <i class="bi bi-arrows-fullscreen me-1" aria-hidden="true"></i>View Details
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col-md-6 project-item" data-project-category="js-app">
+            <article class="surface-card interactive-card p-4 h-100 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+                <span class="project-category-badge">JS Logic</span>
+                <span class="small text-muted-custom font-mono">2026</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Group 6 Theme &amp; Validation Engine</h3>
+              <p class="text-secondary-custom small mb-3 flex-grow-1">
+                Built the shared JavaScript layer powering dark/light mode persistence, accent color switching, skill filtering, and contact form validation across all 4 member pages.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-tag">CSS Variables</span>
+                <span class="tech-tag">Bootstrap Modal</span>
+                <span class="tech-tag">Regex Validation</span>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  class="btn btn-outline-accent btn-sm"
+                  data-project-trigger
+                  data-title="Group 6 Theme &amp; Validation Engine"
+                  data-category="JavaScript Logic"
+                  data-term="L&amp;T EduTech · Set 3, Project 2"
+                  data-summary="Reusable client-side script shared by Chandan, Sourav, Shristi, and Jatin to unify interactive UI features without code duplication."
+                  data-problem="Maintaining separate scripts on four HTML pages creates inconsistent behavior and duplicate bug fixes."
+                  data-approach="Encapsulated theme sync, data-attribute modal hydration, filter toggles, and form rules inside a single IIFE module."
+                  data-outcome="Seamless theme and accent continuity when jumping across all four Group 6 profiles."
+                  data-tech="Vanilla JS, CSS Custom Properties, Bootstrap 5 JS API, localStorage"
+                  data-highlights="Zero flash on page load via early head script|Reusable modal populated from HTML data attributes|Live character counter and accessible invalid feedback">
+                  <i class="bi bi-arrows-fullscreen me-1" aria-hidden="true"></i>View Details
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="col-md-6 project-item" data-project-category="ui">
+            <article class="surface-card interactive-card p-4 h-100 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+                <span class="project-category-badge">Responsive UI</span>
+                <span class="small text-muted-custom font-mono">2026</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Accessible Login &amp; Onboarding Pattern Kit</h3>
+              <p class="text-secondary-custom small mb-3 flex-grow-1">
+                Collection of clean form patterns featuring password-strength meters, inline error hints, and high-contrast focus outlines.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-tag">HTML5 Forms</span>
+                <span class="tech-tag">ARIA Live</span>
+                <span class="tech-tag">Bootstrap 5</span>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  class="btn btn-outline-accent btn-sm"
+                  data-project-trigger
+                  data-title="Accessible Login &amp; Onboarding Pattern Kit"
+                  data-category="Responsive UI"
+                  data-term="UI Practice · 2026"
+                  data-summary="Reusable front-end form components focusing on clarity, screen-reader labels, and real-time password policy hints."
+                  data-problem="Many student web projects disable outline rings or rely only on color to show form errors."
+                  data-approach="Paired explicit icons, descriptive invalid-feedback blocks, and keyboard-navigable toggle buttons."
+                  data-outcome="Created a clean reference template used in our Group 6 portfolio contact sections."
+                  data-tech="HTML5, Bootstrap 5 Forms, Bootstrap Icons, CSS Focus Rings"
+                  data-highlights="Works smoothly with keyboard-only Tab navigation|Clear visual + text error indicators|Supports light and dark surfaces">
+                  <i class="bi bi-arrows-fullscreen me-1" aria-hidden="true"></i>View Details
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Section -->
+    <section id="education" class="section-block section-alt">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <span class="section-eyebrow">04 / Academic Path</span>
+            <h2 class="section-heading mb-3">Education &amp; Milestones</h2>
+            <p class="text-secondary-custom">
+              Pursuing B.Tech Computer Science &amp; Engineering at Galgotias University, Greater Noida, while sharpening front-end architecture and JavaScript engineering skills.
+            </p>
+            <div class="surface-card p-3 mt-3">
+              <div class="small fw-bold text-accent mb-1">Coursework &amp; Practice</div>
+              <ul class="small text-secondary-custom mb-0 ps-3">
+                <li>L&amp;T EduTech: IT World Essentials (Set 3)</li>
+                <li>Web Technologies: HTML5, CSS3 &amp; Bootstrap 5</li>
+                <li>Problem Solving &amp; JavaScript DOM Logic</li>
+                <li>UI Accessibility &amp; Responsive Design</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="surface-card p-4">
+              <div class="timeline-list">
+                <div class="timeline-node">
+                  <div class="d-flex flex-wrap justify-content-between gap-2">
+                    <h3 class="h6 fw-bold mb-1">B.Tech in Computer Science &amp; Engineering</h3>
+                    <span class="tech-tag">2026 – 2030</span>
+                  </div>
+                  <div class="small fw-semibold text-accent mb-1">Galgotias University, Greater Noida</div>
+                  <p class="small text-muted-custom mb-0">
+                    Enrollment ID: <code>26SCSE1010504</code>. First-year undergraduate focusing on web UI engineering, clean JavaScript logic, and collaborative Group 6 projects.
+                  </p>
+                </div>
+
+                <div class="timeline-node">
+                  <div class="d-flex flex-wrap justify-content-between gap-2">
+                    <h3 class="h6 fw-bold mb-1">L&amp;T EduTech — IT World Essentials</h3>
+                    <span class="tech-tag">Set 3 · Project 2</span>
+                  </div>
+                  <div class="small fw-semibold text-accent mb-1">Group 6 Portfolio Interactivity Lead</div>
+                  <p class="small text-muted-custom mb-0">
+                    Implemented the shared interactive JavaScript module, theme/accent persistence, and client-side validation across all four pages.
+                  </p>
+                </div>
+
+                <div class="timeline-node">
+                  <div class="d-flex flex-wrap justify-content-between gap-2">
+                    <h3 class="h6 fw-bold mb-1">Front-End Component Challenges</h3>
+                    <span class="tech-tag">Ongoing · 2026</span>
+                  </div>
+                  <div class="small fw-semibold text-accent mb-1">Self-Driven Practice</div>
+                  <p class="small text-muted-custom mb-0">
+                    Building responsive UI components weekly to master CSS Grid layouts, accessible modals, and vanilla JS state patterns.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-block">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <span class="section-eyebrow">05 / Get in Touch</span>
+            <h2 class="section-heading mb-3">Connect with Sourav</h2>
+            <p class="text-secondary-custom mb-4">
+              Available for front-end UI collaborations, responsive Bootstrap prototyping, and first-year web hackathons.
+            </p>
+
+            <div class="surface-card p-4">
+              <div class="d-flex align-items-start gap-3 mb-3">
+                <div class="icon-box"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i></div>
+                <div>
+                  <div class="small text-muted-custom">Institution</div>
+                  <div class="fw-semibold">Galgotias University, Greater Noida</div>
+                </div>
+              </div>
+              <div class="d-flex align-items-start gap-3 mb-3">
+                <div class="icon-box"><i class="bi bi-hash" aria-hidden="true"></i></div>
+                <div>
+                  <div class="small text-muted-custom">Enrollment Number</div>
+                  <div class="fw-semibold font-mono">26SCSE1010504</div>
+                </div>
+              </div>
+              <div class="d-flex align-items-start gap-3">
+                <div class="icon-box"><i class="bi bi-envelope-at-fill" aria-hidden="true"></i></div>
+                <div>
+                  <div class="small text-muted-custom">Academic Email (Group 6)</div>
+                  <div class="fw-semibold">sourav.26scse1010504@galgotiasuniversity.ac.in</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="surface-card p-4">
+              <div id="contactSuccessAlert" class="alert alert-success d-none mb-4" role="status" aria-live="polite">
+                <div class="fw-bold mb-1"><i class="bi bi-check-circle-fill me-2" aria-hidden="true"></i>Message Validated &amp; Ready!</div>
+                <div id="contactSuccessDetails" class="small mb-0"></div>
+              </div>
+
+              <form id="contactForm" data-member-name="Sourav Kumar" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="contactName" class="form-label fw-semibold small">Your Name</label>
+                    <input type="text" class="form-control" id="contactName" placeholder="e.g. Riya Sharma" required />
+                    <div class="invalid-feedback">Please enter your full name (at least 2 letters).</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="contactEmail" class="form-label fw-semibold small">Email Address</label>
+                    <input type="email" class="form-control" id="contactEmail" placeholder="name@example.com" required />
+                    <div class="invalid-feedback">Please provide a valid email address.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="contactTopic" class="form-label fw-semibold small">Topic</label>
+                    <select class="form-select" id="contactTopic" required>
+                      <option value="">Choose a conversation topic...</option>
+                      <option value="frontend">Front-End UI Collaboration</option>
+                      <option value="javascript">JavaScript Logic &amp; DOM Help</option>
+                      <option value="lt-project">L&amp;T EduTech Group 6 Review</option>
+                      <option value="hackathon">Hackathon / Web Team</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a topic.</div>
+                  </div>
+                  <div class="col-12">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <label for="contactMessage" class="form-label fw-semibold small mb-1">Message</label>
+                      <span id="messageCharCount" class="small text-muted-custom font-mono">0 / 500 characters</span>
+                    </div>
+                    <textarea class="form-control" id="contactMessage" rows="4" maxlength="500" placeholder="Write at least 15 characters about your UI or JS idea..." required></textarea>
+                    <div class="invalid-feedback">Please write a message between 15 and 500 characters.</div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="contactConsent" required />
+                      <label class="form-check-label small text-secondary-custom" for="contactConsent">
+                        I understand this is a static portfolio demo with client-side JavaScript validation.
+                      </label>
+                      <div class="invalid-feedback">Please confirm before submitting.</div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-accent px-4 py-2">
+                      <i class="bi bi-send-fill me-2" aria-hidden="true"></i>Send Message
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Member Pager -->
+        <div class="member-pager mt-5 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-3 no-print">
+          <div>
+            <span class="small text-muted-custom d-block">Viewing Profile 2 of 4</span>
+            <strong>Sourav Kumar · Group 6</strong>
+          </div>
+          <div class="d-flex gap-2">
+            <a href="index.html" class="btn btn-outline-secondary btn-sm">
+              <i class="bi bi-arrow-left me-1" aria-hidden="true"></i>Prev: Chandan
+            </a>
+            <a href="shristi.html" class="btn btn-accent btn-sm">
+              Next: Shristi Singh<i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Project Detail Modal -->
+  <div class="modal fade" id="projectDetailModal" tabindex="-1" aria-labelledby="modalProjectTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <span id="modalProjectCategory" class="project-category-badge me-2">Category</span>
+            <span id="modalProjectTerm" class="small text-muted-custom font-mono">2026</span>
+            <h3 class="modal-title h5 fw-bold mt-2" id="modalProjectTitle">Project Title</h3>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close modal"></button>
+        </div>
+        <div class="modal-body">
+          <p id="modalProjectSummary" class="text-secondary-custom mb-3"></p>
+          <div class="row g-3 mb-3">
+            <div class="col-md-4">
+              <div class="surface-card p-3 h-100">
+                <div class="small fw-bold text-accent mb-1">Problem</div>
+                <p id="modalProjectProblem" class="small text-muted-custom mb-0"></p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="surface-card p-3 h-100">
+                <div class="small fw-bold text-accent mb-1">Approach</div>
+                <p id="modalProjectApproach" class="small text-muted-custom mb-0"></p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="surface-card p-3 h-100">
+                <div class="small fw-bold text-accent mb-1">Outcome</div>
+                <p id="modalProjectOutcome" class="small text-muted-custom mb-0"></p>
+              </div>
+            </div>
+          </div>
+          <div class="mb-3">
+            <div class="small fw-bold mb-2">Key Technical Highlights</div>
+            <ul id="modalProjectHighlights" class="small text-secondary-custom ps-3 mb-0"></ul>
+          </div>
+          <div>
+            <div class="small fw-bold mb-2">Technologies Used</div>
+            <div id="modalProjectTech" class="d-flex flex-wrap gap-1"></div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-3 align-items-center">
+        <div class="col-md-6">
+          <div class="d-flex align-items-center gap-2 mb-1">
+            <img src="assets/logo-g6.svg" alt="" width="24" height="24" />
+            <strong>Group 6 · B.Tech CSE (2026)</strong>
+          </div>
+          <p class="small text-muted-custom mb-0">
+            Galgotias University, Greater Noida · L&amp;T EduTech &ldquo;IT World Essentials — Set 3, Project 2&rdquo;
+          </p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <div class="d-flex flex-wrap justify-content-md-end gap-3 mb-1">
+            <a class="footer-link" href="index.html">Chandan</a>
+            <a class="footer-link fw-semibold" href="sourav.html">Sourav</a>
+            <a class="footer-link" href="shristi.html">Shristi</a>
+            <a class="footer-link" href="jatin.html">Jatin</a>
+            <a class="footer-link" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

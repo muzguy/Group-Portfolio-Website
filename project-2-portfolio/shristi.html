@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-accent="violet">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shristi Singh — Group 6 Portfolio | Galgotias University B.Tech CSE</title>
+  <meta name="description" content="Personal portfolio of Shristi Singh (26SCSE1010382), B.Tech CSE 1st Year (2026) at Galgotias University, Greater Noida. Focus: CAD Modeling, UI Prototyping & Algorithmic Problem Solving." />
+  <script>
+    (function () {
+      var t = localStorage.getItem("g6_portfolio_theme") || "light";
+      var a = localStorage.getItem("g6_portfolio_accent") || "violet";
+      document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.setAttribute("data-accent", a);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-default-accent="violet">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+  <!-- Shared Responsive Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top site-navbar" aria-label="Primary navigation">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="assets/logo-g6.svg" alt="Group 6 emblem" width="34" height="34" />
+        <span>Group 6 <span class="text-muted-custom fw-normal">| CSE &rsquo;26</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Academic</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Members (4)
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="index.html">1. Chandan Kumar (26SCSE1010422)</a></li>
+              <li><a class="dropdown-item" href="sourav.html">2. Sourav Kumar (26SCSE1010504)</a></li>
+              <li><a class="dropdown-item active" href="shristi.html">3. Shristi Singh (26SCSE1010382)</a></li>
+              <li><a class="dropdown-item" href="jatin.html">4. Jatin Sharma (26SCSE1010XXX)</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-2 flex-wrap no-print">
+          <div class="accent-picker" role="group" aria-label="Accent color theme">
+            <button type="button" class="accent-dot" data-set-accent="cobalt" title="Cobalt Blue" aria-label="Cobalt accent"></button>
+            <button type="button" class="accent-dot" data-set-accent="teal" title="Ocean Teal" aria-label="Teal accent"></button>
+            <button type="button" class="accent-dot" data-set-accent="violet" title="Indigo Violet" aria-label="Violet accent"></button>
+            <button type="button" class="accent-dot" data-set-accent="emerald" title="Forest Emerald" aria-label="Emerald accent"></button>
+          </div>
+          <button type="button" id="themeToggleBtn" class="theme-toggle-btn">
+            <i id="themeToggleIcon" class="bi bi-moon-stars-fill" aria-hidden="true"></i>
+            <span id="themeToggleLabel">Dark</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Shared Team Switcher Bar -->
+  <div class="team-switcher-bar" role="navigation" aria-label="Group 6 Team Switcher">
+    <div class="container">
+      <div class="team-switcher-scroll">
+        <a href="index.html" class="team-pill">
+          <img src="assets/chandan-avatar.svg" alt="" class="team-pill-avatar" />
+          <span class="team-pill-meta">
+            <span class="team-pill-name">Chandan Kumar</span>
+            <span class="team-pill-id">26SCSE1010422 · Systems &amp; C</span>
+          </span>
+        </a>
+        <a href="sourav.html" class="team-pill">
+          <img src="assets/sourav-avatar.svg" alt="" class="team-pill-avatar" />
+          <span class="team-pill-meta">
+            <span class="team-pill-name">Sourav Kumar</span>
+            <span class="team-pill-id">26SCSE1010504 · Front-End UI</span>
+          </span>
+        </a>
+        <a href="shristi.html" class="team-pill active" aria-current="page">
+          <img src="assets/shristi-avatar.svg" alt="" class="team-pill-avatar" />
+          <span class="team-pill-meta">
+            <span class="team-pill-name">Shristi Singh</span>
+            <span class="team-pill-id">26SCSE1010382 · CAD &amp; Algo</span>
+          </span>
+        </a>
+        <a href="jatin.html" class="team-pill">
+          <img src="assets/jatin-avatar.svg" alt="" class="team-pill-avatar" />
+          <span class="team-pill-meta">
+            <span class="team-pill-name">Jatin Sharma</span>
+            <span class="team-pill-id">26SCSE1010XXX · Networks</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- Hero Section -->
+    <header class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-8">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+              <span class="hero-badge">
+                <i class="bi bi-bounding-box-circles" aria-hidden="true"></i>
+                Member 3 of 4 · Group 6
+              </span>
+              <span class="tech-tag">L&amp;T EduTech · IT World Essentials (Set 3, Project 2)</span>
+            </div>
+
+            <h1 class="hero-title mb-3">Shristi Singh</h1>
+            <p class="hero-lead mb-4">
+              First-year <strong>B.Tech Computer Science &amp; Engineering</strong> student at
+              <strong>Galgotias University, Greater Noida</strong> (Batch 2026), bridging
+              <strong>CAD Modeling, UI Prototyping &amp; Algorithmic Problem Solving</strong>.
+            </p>
+
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-4">
+              <div class="enrollment-pill">
+                <i class="bi bi-person-badge text-accent" aria-hidden="true"></i>
+                <span class="text-muted-custom">Enrollment:</span>
+                <strong id="shristiEnrollment" class="enrollment-code">26SCSE1010382</strong>
+                <button type="button" class="btn btn-sm btn-link p-0 ms-1 text-decoration-none" data-copy-enrollment="26SCSE1010382" data-copy-target="#shristiEnrollment" aria-label="Copy enrollment number">
+                  <i class="bi bi-clipboard"></i>
+                </button>
+              </div>
+              <div class="enrollment-pill">
+                <i class="bi bi-geo-alt text-accent" aria-hidden="true"></i>
+                <span>Greater Noida, UP</span>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2 no-print">
+              <a href="#projects" class="btn btn-accent px-4 py-2">
+                <i class="bi bi-grid-1x2 me-2" aria-hidden="true"></i>Explore Projects
+              </a>
+              <a href="#contact" class="btn btn-outline-accent px-4 py-2">
+                <i class="bi bi-envelope me-2" aria-hidden="true"></i>Contact Shristi
+              </a>
+              <button type="button" class="btn btn-outline-secondary px-3 py-2" data-action="print-profile">
+                <i class="bi bi-printer me-1" aria-hidden="true"></i>Print Profile
+              </button>
+            </div>
+          </div>
+
+          <div class="col-lg-4 text-center">
+            <div class="avatar-frame">
+              <img src="assets/shristi-avatar.svg" alt="Illustrated portrait avatar of Shristi Singh" />
+              <div class="avatar-status-chip">
+                <i class="bi bi-box-seam text-accent me-1" aria-hidden="true"></i>CAD, UI &amp; Algorithms
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Stats Strip -->
+        <div class="row g-3 mt-4 pt-2">
+          <div class="col-6 col-md-3">
+            <div class="stats-card">
+              <div class="stats-label">Primary Focus</div>
+              <div class="stats-value">CAD, UI &amp; Algorithms</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stats-card">
+              <div class="stats-label">Academic Cohort</div>
+              <div class="stats-value">1st Year · Joined 2026</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stats-card">
+              <div class="stats-label">Design &amp; Code</div>
+              <div class="stats-value">AutoCAD, Figma, C/Python</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stats-card">
+              <div class="stats-label">Group 6 Role</div>
+              <div class="stats-value">Visual Identity &amp; SVG Lead</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section-block">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-6">
+            <span class="section-eyebrow">01 / Profile Summary</span>
+            <h2 class="section-heading mb-3">Combining Spatial Engineering Precision with Algorithmic Clarity</h2>
+            <p class="text-secondary-custom">
+              I joined Galgotias University&rsquo;s B.Tech CSE cohort in 2026 with a strong interest in how visual geometry and logical problem solving reinforce one another. In first-year engineering graphics and CAD labs, I learned parametric precision; in UI prototyping, I translate those spatial habits into clean wireframes and SVG illustrations.
+            </p>
+            <p class="text-secondary-custom mb-0">
+              Alongside design and CAD modeling, I practice structured algorithmic problem solving using recursion, matrices, and step-by-step trace verification. For Group 6&rsquo;s L&amp;T EduTech portfolio, I crafted the custom SVG emblem and all four member avatars.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="surface-card p-3 h-100">
+                  <div class="icon-box mb-3"><i class="bi bi-boxes" aria-hidden="true"></i></div>
+                  <h3 class="h6 fw-bold">Parametric CAD</h3>
+                  <p class="small text-muted-custom mb-0">
+                    2D orthographic projections, isometric views, dimensioning, and mechanical part assemblies.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="surface-card p-3 h-100">
+                  <div class="icon-box mb-3"><i class="bi bi-vector-pen" aria-hidden="true"></i></div>
+                  <h3 class="h6 fw-bold">UI Prototyping &amp; SVG</h3>
+                  <p class="small text-muted-custom mb-0">
+                    Wireframing user journeys, visual hierarchy, and hand-tuned lightweight SVG vector assets.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="surface-card p-3 h-100">
+                  <div class="icon-box mb-3"><i class="bi bi-grid-3x3-gap" aria-hidden="true"></i></div>
+                  <h3 class="h6 fw-bold">Algorithmic Logic</h3>
+                  <p class="small text-muted-custom mb-0">
+                    Matrix traversal, backtracking puzzles, greedy heuristics, and dry-run complexity checks.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="surface-card p-3 h-100">
+                  <div class="icon-box mb-3"><i class="bi bi-layers" aria-hidden="true"></i></div>
+                  <h3 class="h6 fw-bold">Design-to-Code</h3>
+                  <p class="small text-muted-custom mb-0">
+                    Translating component specs cleanly into Bootstrap 5 grids and custom CSS tokens.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-block section-alt">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+          <div>
+            <span class="section-eyebrow">02 / Technical Matrix</span>
+            <h2 class="section-heading mb-1">Skills &amp; Proficiency</h2>
+            <p class="text-muted-custom mb-0">Filter across CAD modeling, UI prototyping, and algorithmic computing.</p>
+          </div>
+          <span id="skillsVisibleCount" class="tech-tag">Showing 6 of 6 skills</span>
+        </div>
+
+        <div id="skillsFilterGroup" class="d-flex flex-wrap gap-2 mb-4" role="group" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-skill-filter="all" aria-pressed="true">All Skills</button>
+          <button type="button" class="filter-btn" data-skill-filter="cad" aria-pressed="false">CAD Modeling</button>
+          <button type="button" class="filter-btn" data-skill-filter="design" aria-pressed="false">UI &amp; Vector</button>
+          <button type="button" class="filter-btn" data-skill-filter="algo" aria-pressed="false">Algorithms</button>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="cad">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">2D / 3D CAD Modeling</h3>
+                <span class="project-category-badge">88%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">AutoCAD drafting, constraints, isometric projections, and parametric part dimensions.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="CAD Modeling proficiency" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 88%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="design">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">UI Wireframing &amp; Prototyping</h3>
+                <span class="project-category-badge">90%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">User flow mapping, component spacing systems, and interactive Figma screen flows.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="UI Prototyping proficiency" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 90%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="algo">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">Algorithmic Problem Solving</h3>
+                <span class="project-category-badge">85%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Recursion, 2D matrix traversal, BFS/DFS grid logic, and step-by-step trace proofs.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="Algorithmic Problem Solving proficiency" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 85%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="design,cad">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">SVG Vector Graphics</h3>
+                <span class="project-category-badge">86%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Clean geometric paths, gradients, and crisp scalable icons/avatars for the web.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="SVG Graphics proficiency" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 86%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="algo">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">C &amp; Python Fundamentals</h3>
+                <span class="project-category-badge">81%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Structured functions, lists/arrays, modular testing, and algorithmic scripting.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="C and Python proficiency" aria-valuenow="81" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 81%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="design">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">HTML5, CSS3 &amp; Bootstrap 5</h3>
+                <span class="project-category-badge">83%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Implementing clean typography, card hierarchies, and responsive sections.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="Web Layout proficiency" aria-valuenow="83" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 83%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p id="skillsEmptyState" class="text-muted-custom mt-3 d-none">No skills match the selected category.</p>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-block">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+          <div>
+            <span class="section-eyebrow">03 / Portfolio Artifacts</span>
+            <h2 class="section-heading mb-1">Featured Projects</h2>
+            <p class="text-muted-custom mb-0">Inspect CAD engineering, UI prototyping, and algorithmic projects in detail.</p>
+          </div>
+          <span id="projectsVisibleCount" class="tech-tag">Showing 4 of 4 projects</span>
+        </div>
+
+        <div id="projectsFilterGroup" class="d-flex flex-wrap gap-2 mb-4" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-project-filter="all" aria-pressed="true">All Projects</button>
+          <button type="button" class="filter-btn" data-project-filter="cad" aria-pressed="false">CAD Modeling</button>
+          <button type="button" class="filter-btn" data-project-filter="ui" aria-pressed="false">UI &amp; Vector</button>
+          <button type="button" class="filter-btn" data-project-filter="algo" aria-pressed="false">Algorithms</button>
+        </div>
+
+        <div class="row g-4">
+          <!-- Project 1 -->
+          <div class="col-md-6 project-item" data-project-category="cad">
+            <article class="surface-card interactive-card p-4 h-100 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+                <span class="project-category-badge">CAD Modeling</span>
+                <span class="small text-muted-custom font-mono">Sem 1 · 2026</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Parametric Mounting Bracket &amp; Assembly</h3>
+              <p class="text-secondary-custom small mb-3 flex-grow-1">
+                Precision 2D orthographic drawings and 3D extruded bracket assembly with fillet constraints, bolt-hole tolerances, and section views.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-tag">AutoCAD</span>
+                <span class="tech-tag">Orthographic</span>
+                <span class="tech-tag">3D Extrusion</span>
+                <span class="tech-tag">GD&amp;T Basics</span>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  class="btn btn-outline-accent btn-sm"
+                  data-project-trigger
+                  data-title="Parametric Mounting Bracket &amp; Assembly"
+                  data-category="CAD Modeling"
+                  data-term="Engineering Graphics Lab · 2026"
+                  data-summary="Created a constraint-driven L-bracket and shaft collar assembly with full front, top, and side orthographic engineering sheets."
+                  data-problem="Non-parametric sketches break geometry whenever mounting hole diameters or rib thicknesses change."
+                  data-approach="Applied symmetric geometric constraints and linked key dimensions so resizing the base plate updates hole alignments automatically."
+                  data-outcome="Delivered clean ISO-standard dimension sheets with zero overlapping leader lines."
+                  data-tech="AutoCAD, Isometric Projection, Parametric Constraints, Layer Standards"
+                  data-highlights="Organized geometry across centerlines, hidden lines, and dimension layers|Verified clearance tolerances between collar and bracket|Exported crisp vector PDF sheets for lab evaluation">
+                  <i class="bi bi-arrows-fullscreen me-1" aria-hidden="true"></i>View Details
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-md-6 project-item" data-project-category="ui">
+            <article class="surface-card interactive-card p-4 h-100 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+                <span class="project-category-badge">UI &amp; Vector</span>
+                <span class="small text-muted-custom font-mono">2026</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Smart Campus Wayfinding App Prototype</h3>
+              <p class="text-secondary-custom small mb-3 flex-grow-1">
+                Interactive mobile UI prototype helping new 2026 students locate lecture halls, CSE labs, and library blocks across Galgotias University.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-tag">UI Wireframes</span>
+                <span class="tech-tag">Figma Flows</span>
+                <span class="tech-tag">User Journey</span>
+                <span class="tech-tag">Accessibility</span>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  class="btn btn-outline-accent btn-sm"
+                  data-project-trigger
+                  data-title="Smart Campus Wayfinding App Prototype"
+                  data-category="UI Prototyping"
+                  data-term="Design Sprint · 2026"
+                  data-summary="End-to-end clickable wireframe and high-contrast mobile UI concept for navigating university blocks, labs, and help desks."
+                  data-problem="First-year students in their opening weeks often struggle to match room codes to building wings."
+                  data-approach="Mapped a 3-tap search-to-route flow with quick floor filters, block badges, and readable directional cards."
+                  data-outcome="Tested prototype navigation with 10 peers, simplifying the home screen from 6 tabs down to 3 clear entry points."
+                  data-tech="Figma, Wireframing, Component Variants, Color Contrast Checks"
+                  data-highlights="Designed low-fi flow before high-fi visual system|Included wheelchair-accessible route indicator toggle|Reusable card tokens compatible with Bootstrap 5">
+                  <i class="bi bi-arrows-fullscreen me-1" aria-hidden="true"></i>View Details
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col-md-6 project-item" data-project-category="algo">
+            <article class="surface-card interactive-card p-4 h-100 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+                <span class="project-category-badge">Algorithms</span>
+                <span class="small text-muted-custom font-mono">Sem 1 · 2026</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Grid Maze &amp; Shortest-Path Solver</h3>
+              <p class="text-secondary-custom small mb-3 flex-grow-1">
+                Algorithmic solver comparing Breadth-First Search and recursive backtracking to find shortest obstacle-free paths on 2D matrices.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-tag">C / Python</span>
+                <span class="tech-tag">BFS Queue</span>
+                <span class="tech-tag">Backtracking</span>
+                <span class="tech-tag">2D Matrices</span>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  class="btn btn-outline-accent btn-sm"
+                  data-project-trigger
+                  data-title="Grid Maze &amp; Shortest-Path Solver"
+                  data-category="Algorithmic Problem Solving"
+                  data-term="Algorithm Practice · 2026"
+                  data-summary="Console visualizer that reads an N×M obstacle grid and traces either the first valid recursive path or the guaranteed shortest BFS route."
+                  data-problem="Recursive DFS finds a path quickly but doesn't guarantee minimum step count on unweighted grids."
+                  data-approach="Implemented a parent-pointer matrix alongside a circular queue for BFS so the optimal path can be reconstructed cleanly."
+                  data-outcome="Demonstrated clear step-count differences on open vs. branching mazes with ASCII path overlays."
+                  data-tech="C, Circular Queue, 2D Arrays, Backtracking, Complexity Analysis"
+                  data-highlights="Handles unreachable targets gracefully without infinite loops|Prints step-by-step visited coordinates|Compares DFS vs. BFS memory usage">
+                  <i class="bi bi-arrows-fullscreen me-1" aria-hidden="true"></i>View Details
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="col-md-6 project-item" data-project-category="ui">
+            <article class="surface-card interactive-card p-4 h-100 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+                <span class="project-category-badge">UI &amp; Vector</span>
+                <span class="small text-muted-custom font-mono">L&amp;T EduTech · Set 3</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Group 6 SVG Brand &amp; Avatar System</h3>
+              <p class="text-secondary-custom small mb-3 flex-grow-1">
+                Hand-crafted the lightweight <code>logo-g6.svg</code> emblem and 4 distinct member portrait avatars matching each teammate&rsquo;s engineering focus.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-tag">SVG Paths</span>
+                <span class="tech-tag">Visual Identity</span>
+                <span class="tech-tag">Zero Raster Assets</span>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  class="btn btn-outline-accent btn-sm"
+                  data-project-trigger
+                  data-title="Group 6 SVG Brand &amp; Avatar System"
+                  data-category="Visual Identity &amp; SVG"
+                  data-term="L&amp;T EduTech · Set 3, Project 2"
+                  data-summary="Custom vector asset suite built entirely in clean inline-friendly SVG without heavy PNG downloads."
+                  data-problem="Generic stock photos feel impersonal and slow down static portfolio loading."
+                  data-approach="Designed five cohesive 240×240 and 64×64 SVGs incorporating subtle terminal, code-bracket, CAD cube, and network node motifs."
+                  data-outcome="Crisp Retina rendering at any zoom level with total asset size under 12 KB."
+                  data-tech="SVG 1.1, Linear Gradients, Vector Geometry, Accessibility Labels"
+                  data-highlights="Unique focus badge embedded in each member avatar|Instant loading with zero external image dependencies|Consistent rounded geometry across team switcher thumbnails">
+                  <i class="bi bi-arrows-fullscreen me-1" aria-hidden="true"></i>View Details
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Section -->
+    <section id="education" class="section-block section-alt">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <span class="section-eyebrow">04 / Academic Path</span>
+            <h2 class="section-heading mb-3">Education &amp; Milestones</h2>
+            <p class="text-secondary-custom">
+              First-year B.Tech CSE undergraduate at Galgotias University, Greater Noida, developing engineering drafting skills, human-centered UI thinking, and algorithmic discipline.
+            </p>
+            <div class="surface-card p-3 mt-3">
+              <div class="small fw-bold text-accent mb-1">Coursework Highlights</div>
+              <ul class="small text-secondary-custom mb-0 ps-3">
+                <li>Engineering Graphics &amp; CAD Lab</li>
+                <li>L&amp;T EduTech: IT World Essentials (Set 3)</li>
+                <li>Problem Solving &amp; Algorithm Design</li>
+                <li>UI/UX Wireframing &amp; Web Foundations</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="surface-card p-4">
+              <div class="timeline-list">
+                <div class="timeline-node">
+                  <div class="d-flex flex-wrap justify-content-between gap-2">
+                    <h3 class="h6 fw-bold mb-1">B.Tech in Computer Science &amp; Engineering</h3>
+                    <span class="tech-tag">2026 – 2030</span>
+                  </div>
+                  <div class="small fw-semibold text-accent mb-1">Galgotias University, Greater Noida</div>
+                  <p class="small text-muted-custom mb-0">
+                    Enrollment ID: <code>26SCSE1010382</code>. Exploring intersections between CAD modeling, visual UI prototyping, and foundational computer science algorithms.
+                  </p>
+                </div>
+
+                <div class="timeline-node">
+                  <div class="d-flex flex-wrap justify-content-between gap-2">
+                    <h3 class="h6 fw-bold mb-1">L&amp;T EduTech — IT World Essentials</h3>
+                    <span class="tech-tag">Set 3 · Project 2</span>
+                  </div>
+                  <div class="small fw-semibold text-accent mb-1">Group 6 Visual &amp; SVG Designer</div>
+                  <p class="small text-muted-custom mb-0">
+                    Created the Group 6 vector emblem, four member avatars, and card layout hierarchy for the collaborative portfolio submission.
+                  </p>
+                </div>
+
+                <div class="timeline-node">
+                  <div class="d-flex flex-wrap justify-content-between gap-2">
+                    <h3 class="h6 fw-bold mb-1">Algorithmic &amp; Design Practice</h3>
+                    <span class="tech-tag">Ongoing · 2026</span>
+                  </div>
+                  <div class="small fw-semibold text-accent mb-1">Cross-Disciplinary Growth</div>
+                  <p class="small text-muted-custom mb-0">
+                    Solving weekly matrix and recursion problems alongside drafting clean CAD parts and clickable UI prototypes.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-block">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <span class="section-eyebrow">05 / Get in Touch</span>
+            <h2 class="section-heading mb-3">Connect with Shristi</h2>
+            <p class="text-secondary-custom mb-4">
+              Always excited to collaborate on UI prototypes, CAD modeling projects, SVG visual systems, and algorithmic problem-solving teams.
+            </p>
+
+            <div class="surface-card p-4">
+              <div class="d-flex align-items-start gap-3 mb-3">
+                <div class="icon-box"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i></div>
+                <div>
+                  <div class="small text-muted-custom">Institution</div>
+                  <div class="fw-semibold">Galgotias University, Greater Noida</div>
+                </div>
+              </div>
+              <div class="d-flex align-items-start gap-3 mb-3">
+                <div class="icon-box"><i class="bi bi-hash" aria-hidden="true"></i></div>
+                <div>
+                  <div class="small text-muted-custom">Enrollment Number</div>
+                  <div class="fw-semibold font-mono">26SCSE1010382</div>
+                </div>
+              </div>
+              <div class="d-flex align-items-start gap-3">
+                <div class="icon-box"><i class="bi bi-envelope-at-fill" aria-hidden="true"></i></div>
+                <div>
+                  <div class="small text-muted-custom">Academic Email (Group 6)</div>
+                  <div class="fw-semibold">shristi.26scse1010382@galgotiasuniversity.ac.in</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="surface-card p-4">
+              <div id="contactSuccessAlert" class="alert alert-success d-none mb-4" role="status" aria-live="polite">
+                <div class="fw-bold mb-1"><i class="bi bi-check-circle-fill me-2" aria-hidden="true"></i>Message Validated &amp; Ready!</div>
+                <div id="contactSuccessDetails" class="small mb-0"></div>
+              </div>
+
+              <form id="contactForm" data-member-name="Shristi Singh" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="contactName" class="form-label fw-semibold small">Your Name</label>
+                    <input type="text" class="form-control" id="contactName" placeholder="e.g. Ananya Gupta" required />
+                    <div class="invalid-feedback">Please enter your full name (at least 2 letters).</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="contactEmail" class="form-label fw-semibold small">Email Address</label>
+                    <input type="email" class="form-control" id="contactEmail" placeholder="name@example.com" required />
+                    <div class="invalid-feedback">Please provide a valid email address.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="contactTopic" class="form-label fw-semibold small">Topic</label>
+                    <select class="form-select" id="contactTopic" required>
+                      <option value="">Choose a conversation topic...</option>
+                      <option value="cad">CAD Modeling &amp; Drafting</option>
+                      <option value="ui-proto">UI Prototyping &amp; SVG Design</option>
+                      <option value="algorithms">Algorithmic Problem Solving</option>
+                      <option value="lt-project">L&amp;T EduTech Group 6 Review</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a topic.</div>
+                  </div>
+                  <div class="col-12">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <label for="contactMessage" class="form-label fw-semibold small mb-1">Message</label>
+                      <span id="messageCharCount" class="small text-muted-custom font-mono">0 / 500 characters</span>
+                    </div>
+                    <textarea class="form-control" id="contactMessage" rows="4" maxlength="500" placeholder="Write at least 15 characters about your design or algorithm project..." required></textarea>
+                    <div class="invalid-feedback">Please write a message between 15 and 500 characters.</div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="contactConsent" required />
+                      <label class="form-check-label small text-secondary-custom" for="contactConsent">
+                        I understand this is a static portfolio demo with client-side JavaScript validation.
+                      </label>
+                      <div class="invalid-feedback">Please confirm before submitting.</div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-accent px-4 py-2">
+                      <i class="bi bi-send-fill me-2" aria-hidden="true"></i>Send Message
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Member Pager -->
+        <div class="member-pager mt-5 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-3 no-print">
+          <div>
+            <span class="small text-muted-custom d-block">Viewing Profile 3 of 4</span>
+            <strong>Shristi Singh · Group 6</strong>
+          </div>
+          <div class="d-flex gap-2">
+            <a href="sourav.html" class="btn btn-outline-secondary btn-sm">
+              <i class="bi bi-arrow-left me-1" aria-hidden="true"></i>Prev: Sourav
+            </a>
+            <a href="jatin.html" class="btn btn-accent btn-sm">
+              Next: Jatin Sharma<i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Project Detail Modal -->
+  <div class="modal fade" id="projectDetailModal" tabindex="-1" aria-labelledby="modalProjectTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <span id="modalProjectCategory" class="project-category-badge me-2">Category</span>
+            <span id="modalProjectTerm" class="small text-muted-custom font-mono">2026</span>
+            <h3 class="modal-title h5 fw-bold mt-2" id="modalProjectTitle">Project Title</h3>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close modal"></button>
+        </div>
+        <div class="modal-body">
+          <p id="modalProjectSummary" class="text-secondary-custom mb-3"></p>
+          <div class="row g-3 mb-3">
+            <div class="col-md-4">
+              <div class="surface-card p-3 h-100">
+                <div class="small fw-bold text-accent mb-1">Problem</div>
+                <p id="modalProjectProblem" class="small text-muted-custom mb-0"></p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="surface-card p-3 h-100">
+                <div class="small fw-bold text-accent mb-1">Approach</div>
+                <p id="modalProjectApproach" class="small text-muted-custom mb-0"></p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="surface-card p-3 h-100">
+                <div class="small fw-bold text-accent mb-1">Outcome</div>
+                <p id="modalProjectOutcome" class="small text-muted-custom mb-0"></p>
+              </div>
+            </div>
+          </div>
+          <div class="mb-3">
+            <div class="small fw-bold mb-2">Key Technical Highlights</div>
+            <ul id="modalProjectHighlights" class="small text-secondary-custom ps-3 mb-0"></ul>
+          </div>
+          <div>
+            <div class="small fw-bold mb-2">Technologies Used</div>
+            <div id="modalProjectTech" class="d-flex flex-wrap gap-1"></div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-3 align-items-center">
+        <div class="col-md-6">
+          <div class="d-flex align-items-center gap-2 mb-1">
+            <img src="assets/logo-g6.svg" alt="" width="24" height="24" />
+            <strong>Group 6 · B.Tech CSE (2026)</strong>
+          </div>
+          <p class="small text-muted-custom mb-0">
+            Galgotias University, Greater Noida · L&amp;T EduTech &ldquo;IT World Essentials — Set 3, Project 2&rdquo;
+          </p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <div class="d-flex flex-wrap justify-content-md-end gap-3 mb-1">
+            <a class="footer-link" href="index.html">Chandan</a>
+            <a class="footer-link" href="sourav.html">Sourav</a>
+            <a class="footer-link fw-semibold" href="shristi.html">Shristi</a>
+            <a class="footer-link" href="jatin.html">Jatin</a>
+            <a class="footer-link" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

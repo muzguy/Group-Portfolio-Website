@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Jatin Sharma Avatar">
+  <defs>
+    <linearGradient id="bgJatin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dcfce7"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+    <linearGradient id="shirtJatin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="36" fill="url(#bgJatin)"/>
+  <!-- Network nodes decoration -->
+  <g opacity="0.28" stroke="#047857" stroke-width="1.6" fill="#047857">
+    <line x1="26" y1="34" x2="54" y2="26"/>
+    <line x1="26" y1="34" x2="46" y2="56"/>
+    <circle cx="26" cy="34" r="3.5"/>
+    <circle cx="54" cy="26" r="3.5"/>
+    <circle cx="46" cy="56" r="3.5"/>
+  </g>
+  <!-- Network/Server badge -->
+  <g transform="translate(166, 26)">
+    <rect width="48" height="34" rx="8" fill="#0f172a"/>
+    <circle cx="14" cy="17" r="3" fill="#34d399"/>
+    <circle cx="24" cy="11" r="3" fill="#38bdf8"/>
+    <circle cx="34" cy="22" r="3" fill="#34d399"/>
+    <line x1="16" y1="15.5" x2="22" y2="12" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="26" y1="12.5" x2="32" y2="20" stroke="#94a3b8" stroke-width="1.5"/>
+  </g>
+  <!-- Shoulders -->
+  <path d="M44 240c6-42 36-62 76-62s70 20 76 62H44z" fill="url(#shirtJatin)"/>
+  <path d="M100 178v28M140 178v28" stroke="#a7f3d0" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Neck -->
+  <rect x="104" y="148" width="32" height="34" rx="14" fill="#d99b72"/>
+  <!-- Ears -->
+  <circle cx="72" cy="112" r="10" fill="#d99b72"/>
+  <circle cx="168" cy="112" r="10" fill="#d99b72"/>
+  <!-- Head -->
+  <rect x="74" y="56" width="92" height="104" rx="44" fill="#e8ae86"/>
+  <!-- Hair -->
+  <path d="M72 96c0-32 22-50 48-50 28 0 48 18 48 50-8-12-18-18-32-18-16 0-26 4-36 0-12-4-20 4-28 18z" fill="#0f172a"/>
+  <!-- Eyes -->
+  <circle cx="99" cy="109" r="3.8" fill="#0f172a"/>
+  <circle cx="141" cy="109" r="3.8" fill="#0f172a"/>
+  <circle cx="100.4" cy="107.5" r="1.2" fill="#ffffff"/>
+  <circle cx="142.4" cy="107.5" r="1.2" fill="#ffffff"/>
+  <!-- Brows -->
+  <path d="M88 94c6-3 14-3 20 0M132 94c6-3 14-3 20 0" stroke="#0f172a" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- Smile -->
+  <path d="M106 133c8 6 20 6 28 0" stroke="#7c2d12" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+</svg>

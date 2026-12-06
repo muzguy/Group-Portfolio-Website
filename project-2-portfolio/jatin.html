@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-accent="emerald">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jatin Sharma — Group 6 Portfolio | Galgotias University B.Tech CSE</title>
+  <meta name="description" content="Personal portfolio of Jatin Sharma (26SCSE1010XXX — Enrollment Pending), B.Tech CSE 1st Year (2026) at Galgotias University, Greater Noida. Focus: Computer Networks, Linux Fundamentals & Backend Logic." />
+  <script>
+    (function () {
+      var t = localStorage.getItem("g6_portfolio_theme") || "light";
+      var a = localStorage.getItem("g6_portfolio_accent") || "emerald";
+      document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.setAttribute("data-accent", a);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-default-accent="emerald">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+  <!-- Shared Responsive Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top site-navbar" aria-label="Primary navigation">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="assets/logo-g6.svg" alt="Group 6 emblem" width="34" height="34" />
+        <span>Group 6 <span class="text-muted-custom fw-normal">| CSE &rsquo;26</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Academic</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Members (4)
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="index.html">1. Chandan Kumar (26SCSE1010422)</a></li>
+              <li><a class="dropdown-item" href="sourav.html">2. Sourav Kumar (26SCSE1010504)</a></li>
+              <li><a class="dropdown-item" href="shristi.html">3. Shristi Singh (26SCSE1010382)</a></li>
+              <li><a class="dropdown-item active" href="jatin.html">4. Jatin Sharma (26SCSE1010XXX)</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-2 flex-wrap no-print">
+          <div class="accent-picker" role="group" aria-label="Accent color theme">
+            <button type="button" class="accent-dot" data-set-accent="cobalt" title="Cobalt Blue" aria-label="Cobalt accent"></button>
+            <button type="button" class="accent-dot" data-set-accent="teal" title="Ocean Teal" aria-label="Teal accent"></button>
+            <button type="button" class="accent-dot" data-set-accent="violet" title="Indigo Violet" aria-label="Violet accent"></button>
+            <button type="button" class="accent-dot" data-set-accent="emerald" title="Forest Emerald" aria-label="Emerald accent"></button>
+          </div>
+          <button type="button" id="themeToggleBtn" class="theme-toggle-btn">
+            <i id="themeToggleIcon" class="bi bi-moon-stars-fill" aria-hidden="true"></i>
+            <span id="themeToggleLabel">Dark</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Shared Team Switcher Bar -->
+  <div class="team-switcher-bar" role="navigation" aria-label="Group 6 Team Switcher">
+    <div class="container">
+      <div class="team-switcher-scroll">
+        <a href="index.html" class="team-pill">
+          <img src="assets/chandan-avatar.svg" alt="" class="team-pill-avatar" />
+          <span class="team-pill-meta">
+            <span class="team-pill-name">Chandan Kumar</span>
+            <span class="team-pill-id">26SCSE1010422 · Systems &amp; C</span>
+          </span>
+        </a>
+        <a href="sourav.html" class="team-pill">
+          <img src="assets/sourav-avatar.svg" alt="" class="team-pill-avatar" />
+          <span class="team-pill-meta">
+            <span class="team-pill-name">Sourav Kumar</span>
+            <span class="team-pill-id">26SCSE1010504 · Front-End UI</span>
+          </span>
+        </a>
+        <a href="shristi.html" class="team-pill">
+          <img src="assets/shristi-avatar.svg" alt="" class="team-pill-avatar" />
+          <span class="team-pill-meta">
+            <span class="team-pill-name">Shristi Singh</span>
+            <span class="team-pill-id">26SCSE1010382 · CAD &amp; Algo</span>
+          </span>
+        </a>
+        <a href="jatin.html" class="team-pill active" aria-current="page">
+          <img src="assets/jatin-avatar.svg" alt="" class="team-pill-avatar" />
+          <span class="team-pill-meta">
+            <span class="team-pill-name">Jatin Sharma</span>
+            <span class="team-pill-id" data-pending-enrollment-display>26SCSE1010XXX · Networks</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- Hero Section -->
+    <header class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-8">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+              <span class="hero-badge">
+                <i class="bi bi-hdd-network-fill" aria-hidden="true"></i>
+                Member 4 of 4 · Group 6
+              </span>
+              <span class="tech-tag">L&amp;T EduTech · IT World Essentials (Set 3, Project 2)</span>
+            </div>
+
+            <h1 class="hero-title mb-3">Jatin Sharma</h1>
+            <p class="hero-lead mb-4">
+              First-year <strong>B.Tech Computer Science &amp; Engineering</strong> student at
+              <strong>Galgotias University, Greater Noida</strong> (Batch 2026), exploring
+              <strong>Computer Networks, Linux Fundamentals &amp; Backend Logic</strong>.
+            </p>
+
+            <!-- Enrollment Placeholder Badge (Clean & Editable Preview) -->
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+              <div class="enrollment-pill enrollment-placeholder">
+                <i class="bi bi-person-badge text-accent" aria-hidden="true"></i>
+                <span class="text-muted-custom">Enrollment:</span>
+                <!-- Editable Placeholder: Replace 26SCSE1010XXX once university ID is issued -->
+                <strong id="jatinEnrollment" class="enrollment-code" data-pending-enrollment-display>26SCSE1010XXX</strong>
+                <span id="enrollmentPendingTag" class="pending-tag">Enrollment Pending</span>
+                <button type="button" id="editEnrollmentBtn" class="btn btn-sm btn-link p-0 ms-1 text-decoration-none no-print" title="Preview replacing placeholder ID" aria-label="Preview replacing enrollment placeholder">
+                  <i class="bi bi-pencil-square"></i>
+                </button>
+              </div>
+              <div class="enrollment-pill">
+                <i class="bi bi-geo-alt text-accent" aria-hidden="true"></i>
+                <span>Greater Noida, UP</span>
+              </div>
+            </div>
+
+            <!-- Inline Placeholder Editor (hidden until clicked) -->
+            <div id="enrollmentEditorBox" class="surface-card p-3 mb-4 d-none no-print" style="max-width: 440px;">
+              <label for="enrollmentPreviewInput" class="form-label small fw-semibold mb-1">Preview Final Enrollment ID</label>
+              <div class="input-group input-group-sm">
+                <input type="text" id="enrollmentPreviewInput" class="form-control font-mono" placeholder="e.g. 26SCSE1010519" maxlength="13" />
+                <button type="button" id="applyEnrollmentPreviewBtn" class="btn btn-accent">Apply</button>
+                <button type="button" id="resetEnrollmentPreviewBtn" class="btn btn-outline-secondary">Reset</button>
+              </div>
+              <div class="invalid-feedback d-block small text-muted-custom mt-1">
+                Format: <code>26SCSE1010</code> followed by 3 digits (updates placeholder preview only).
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2 mt-3 no-print">
+              <a href="#projects" class="btn btn-accent px-4 py-2">
+                <i class="bi bi-diagram-2 me-2" aria-hidden="true"></i>Explore Projects
+              </a>
+              <a href="#contact" class="btn btn-outline-accent px-4 py-2">
+                <i class="bi bi-envelope me-2" aria-hidden="true"></i>Contact Jatin
+              </a>
+              <button type="button" class="btn btn-outline-secondary px-3 py-2" data-action="print-profile">
+                <i class="bi bi-printer me-1" aria-hidden="true"></i>Print Profile
+              </button>
+            </div>
+          </div>
+
+          <div class="col-lg-4 text-center">
+            <div class="avatar-frame">
+              <img src="assets/jatin-avatar.svg" alt="Illustrated portrait avatar of Jatin Sharma" />
+              <div class="avatar-status-chip">
+                <i class="bi bi-terminal-dash text-accent me-1" aria-hidden="true"></i>Networks &amp; Linux
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Stats Strip -->
+        <div class="row g-3 mt-4 pt-2">
+          <div class="col-6 col-md-3">
+            <div class="stats-card">
+              <div class="stats-label">Primary Focus</div>
+              <div class="stats-value">Networks, Linux &amp; Backend</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stats-card">
+              <div class="stats-label">Academic Cohort</div>
+              <div class="stats-value">1st Year · Joined 2026</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stats-card">
+              <div class="stats-label">Core Environment</div>
+              <div class="stats-value">Bash, TCP/IP, JSON, Git</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stats-card">
+              <div class="stats-label">Group 6 Role</div>
+              <div class="stats-value">QA, Validation &amp; Infra Lead</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section-block">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-6">
+            <span class="section-eyebrow">01 / Profile Summary</span>
+            <h2 class="section-heading mb-3">Understanding How Packets, Shells, and Services Communicate</h2>
+            <p class="text-secondary-custom">
+              I entered Galgotias University&rsquo;s B.Tech CSE program in 2026 fascinated by what happens behind the scenes when a browser requests a webpage or a server handles concurrent requests. Spending time inside Linux shells and packet-level networking labs taught me how permissions, ports, DNS, and IPv4 subnetting fit together.
+            </p>
+            <p class="text-secondary-custom mb-0">
+              Alongside Linux shell scripting and backend request-validation logic, I contributed to Group 6&rsquo;s L&amp;T EduTech <em>IT World Essentials</em> portfolio by testing cross-page navigation, link integrity, and responsive form validation.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="surface-card p-3 h-100">
+                  <div class="icon-box mb-3"><i class="bi bi-router" aria-hidden="true"></i></div>
+                  <h3 class="h6 fw-bold">Computer Networks</h3>
+                  <p class="small text-muted-custom mb-0">
+                    OSI &amp; TCP/IP layers, IPv4 CIDR subnetting, DNS resolution, and HTTP request/response lifecycles.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="surface-card p-3 h-100">
+                  <div class="icon-box mb-3"><i class="bi bi-ubuntu" aria-hidden="true"></i></div>
+                  <h3 class="h6 fw-bold">Linux Fundamentals</h3>
+                  <p class="small text-muted-custom mb-0">
+                    File permissions (<code>chmod</code>), process inspection, pipes, <code>grep</code>/<code>awk</code>, and shell automation.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="surface-card p-3 h-100">
+                  <div class="icon-box mb-3"><i class="bi bi-server" aria-hidden="true"></i></div>
+                  <h3 class="h6 fw-bold">Backend Logic</h3>
+                  <p class="small text-muted-custom mb-0">
+                    Input sanitization, structured JSON schemas, HTTP status semantics, and clean error handling.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="surface-card p-3 h-100">
+                  <div class="icon-box mb-3"><i class="bi bi-shield-check" aria-hidden="true"></i></div>
+                  <h3 class="h6 fw-bold">QA &amp; Verification</h3>
+                  <p class="small text-muted-custom mb-0">
+                    Auditing cross-page routes, edge-case inputs, and responsive checks across Group 6&rsquo;s pages.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-block section-alt">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+          <div>
+            <span class="section-eyebrow">02 / Technical Matrix</span>
+            <h2 class="section-heading mb-1">Skills &amp; Proficiency</h2>
+            <p class="text-muted-custom mb-0">Filter by networking, Linux command-line, or backend fundamentals.</p>
+          </div>
+          <span id="skillsVisibleCount" class="tech-tag">Showing 6 of 6 skills</span>
+        </div>
+
+        <div id="skillsFilterGroup" class="d-flex flex-wrap gap-2 mb-4" role="group" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-skill-filter="all" aria-pressed="true">All Skills</button>
+          <button type="button" class="filter-btn" data-skill-filter="networking" aria-pressed="false">Networking</button>
+          <button type="button" class="filter-btn" data-skill-filter="linux" aria-pressed="false">Linux &amp; CLI</button>
+          <button type="button" class="filter-btn" data-skill-filter="backend" aria-pressed="false">Backend Logic</button>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="networking">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">TCP/IP &amp; IPv4 Subnetting</h3>
+                <span class="project-category-badge">87%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">CIDR masks, broadcast/network ID calculation, routing fundamentals, and DNS basics.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="TCP/IP Subnetting proficiency" aria-valuenow="87" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 87%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="linux">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">Linux Shell &amp; Bash Scripting</h3>
+                <span class="project-category-badge">86%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Navigation, file permissions, cron basics, pipelines, and automated log filtering.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="Linux Shell proficiency" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 86%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="backend">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">Backend Validation &amp; JSON</h3>
+                <span class="project-category-badge">82%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Schema validation, REST endpoint design concepts, status codes, and payload hygiene.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="Backend Validation proficiency" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 82%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="networking,linux">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">Network Diagnostics CLI</h3>
+                <span class="project-category-badge">84%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Troubleshooting connectivity with <code>ping</code>, <code>traceroute</code>, <code>nslookup</code>, and <code>curl</code>.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="Network Diagnostics proficiency" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 84%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="backend,linux">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">Python &amp; C Foundations</h3>
+                <span class="project-category-badge">79%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">CLI tooling, socket basics, bitwise operations, and structured exception handling.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="Python and C proficiency" aria-valuenow="79" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 79%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="backend">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">HTML5, Bootstrap 5 &amp; Git</h3>
+                <span class="project-category-badge">77%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Building structured documentation pages, form validation tests, and Git commits.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="Web and Git proficiency" aria-valuenow="77" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 77%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p id="skillsEmptyState" class="text-muted-custom mt-3 d-none">No skills match the selected category.</p>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-block">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+          <div>
+            <span class="section-eyebrow">03 / Systems &amp; Network Work</span>
+            <h2 class="section-heading mb-1">Featured Projects</h2>
+            <p class="text-muted-custom mb-0">Select any project to inspect networking calculations, Linux scripts, or backend logic.</p>
+          </div>
+          <span id="projectsVisibleCount" class="tech-tag">Showing 4 of 4 projects</span>
+        </div>
+
+        <div id="projectsFilterGroup" class="d-flex flex-wrap gap-2 mb-4" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-project-filter="all" aria-pressed="true">All Projects</button>
+          <button type="button" class="filter-btn" data-project-filter="networking" aria-pressed="false">Networking</button>
+          <button type="button" class="filter-btn" data-project-filter="linux" aria-pressed="false">Linux Scripts</button>
+          <button type="button" class="filter-btn" data-project-filter="backend" aria-pressed="false">Backend Logic</button>
+        </div>
+
+        <div class="row g-4">
+          <!-- Project 1 -->
+          <div class="col-md-6 project-item" data-project-category="networking">
+            <article class="surface-card interactive-card p-4 h-100 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+                <span class="project-category-badge">Networking</span>
+                <span class="small text-muted-custom font-mono">Sem 1 · 2026</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">IPv4 CIDR &amp; Subnet Mask Calculator</h3>
+              <p class="text-secondary-custom small mb-3 flex-grow-1">
+                Command-line tool computing network address, broadcast IP, usable host range, and wildcard mask from any IPv4/CIDR input using bitwise math.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-tag">Python / C</span>
+                <span class="tech-tag">Bitwise Ops</span>
+                <span class="tech-tag">CIDR /24-/30</span>
+                <span class="tech-tag">IPv4</span>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  class="btn btn-outline-accent btn-sm"
+                  data-project-trigger
+                  data-title="IPv4 CIDR &amp; Subnet Mask Calculator"
+                  data-category="Computer Networks"
+                  data-term="Networking Lab · 2026"
+                  data-summary="Bitwise CLI subnet calculator designed to verify manual VLSM (Variable Length Subnet Masking) lab exercises quickly."
+                  data-problem="Manual binary conversion during subnetting labs is error-prone for non-byte-aligned prefixes like /26 or /27."
+                  data-approach="Converted dotted-quad IPv4 strings to 32-bit unsigned integers, applied bit-shifted masks, and formatted binary + decimal breakdowns."
+                  data-outcome="Validated dozens of lab topologies instantly and flagged invalid octets or out-of-range prefixes."
+                  data-tech="32-bit Bitwise Arithmetic, IPv4 CIDR, Input Validation, CLI"
+                  data-highlights="Displays binary mask alongside dotted-decimal output|Handles /31 and /32 edge cases clearly|Zero external networking libraries needed">
+                  <i class="bi bi-arrows-fullscreen me-1" aria-hidden="true"></i>View Details
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-md-6 project-item" data-project-category="linux">
+            <article class="surface-card interactive-card p-4 h-100 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+                <span class="project-category-badge">Linux Scripts</span>
+                <span class="small text-muted-custom font-mono">2026</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Linux System Health &amp; Log Analyzer</h3>
+              <p class="text-secondary-custom small mb-3 flex-grow-1">
+                Bash utility summarizing disk usage, top CPU processes, uptime, and HTTP/auth error counts from sample Linux system logs.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-tag">Bash</span>
+                <span class="tech-tag">grep / awk</span>
+                <span class="tech-tag">df / ps</span>
+                <span class="tech-tag">SysAdmin</span>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  class="btn btn-outline-accent btn-sm"
+                  data-project-trigger
+                  data-title="Linux System Health &amp; Log Analyzer"
+                  data-category="Linux Fundamentals"
+                  data-term="Linux Lab · 2026"
+                  data-summary="Lightweight shell script producing a clean terminal diagnostic report for Ubuntu lab environments and sample web server logs."
+                  data-problem="Scanning multiple log files and system metrics one command at a time takes extra steps during lab troubleshooting."
+                  data-approach="Combined standard POSIX utilities (df, free, ps, grep, awk, sort, uniq) into a readable single-pass report script."
+                  data-outcome="Generated top-5 offending IPs, 4xx/5xx status tallies, and disk threshold alerts in under a second."
+                  data-tech="Bash, POSIX Utilities, Regular Expressions, Log Parsing"
+                  data-highlights="Safe read-only execution with quoted path variables|Color-coded warning threshold for disk utilization|Supports custom log file paths via CLI flags">
+                  <i class="bi bi-arrows-fullscreen me-1" aria-hidden="true"></i>View Details
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col-md-6 project-item" data-project-category="backend">
+            <article class="surface-card interactive-card p-4 h-100 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+                <span class="project-category-badge">Backend Logic</span>
+                <span class="small text-muted-custom font-mono">2026</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">REST Request Schema &amp; Status Simulator</h3>
+              <p class="text-secondary-custom small mb-3 flex-grow-1">
+                Educational backend logic module demonstrating payload validation, sanitized JSON error envelopes, and standard 2xx/4xx HTTP status mapping.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-tag">JSON Schema</span>
+                <span class="tech-tag">HTTP Status</span>
+                <span class="tech-tag">Input Hygiene</span>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  class="btn btn-outline-accent btn-sm"
+                  data-project-trigger
+                  data-title="REST Request Schema &amp; Status Simulator"
+                  data-category="Backend Logic"
+                  data-term="Self-Study · 2026"
+                  data-summary="Structured request-validation handler modeling how backend APIs reject malformed payloads cleanly before touching storage."
+                  data-problem="Beginners often return generic 500 errors or accept missing fields instead of returning clear 400/422 validation feedback."
+                  data-approach="Wrote deterministic field validators returning field-level error arrays and standardized JSON response envelopes."
+                  data-outcome="Built a solid mental model for server-side validation that directly informed Group 6&rsquo;s client-side form checks."
+                  data-tech="JavaScript / Python, JSON, HTTP Semantics, Regex Rules"
+                  data-highlights="Consistent { ok, status, errors } envelope|Guards against oversized strings and invalid emails|Documented test cases for valid and malformed payloads">
+                  <i class="bi bi-arrows-fullscreen me-1" aria-hidden="true"></i>View Details
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="col-md-6 project-item" data-project-category="networking">
+            <article class="surface-card interactive-card p-4 h-100 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+                <span class="project-category-badge">Networking</span>
+                <span class="small text-muted-custom font-mono">L&amp;T EduTech · Set 3</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Group 6 Portfolio Link &amp; Validation QA</h3>
+              <p class="text-secondary-custom small mb-3 flex-grow-1">
+                Audited all cross-page routes, Team Switcher navigation links, theme persistence, and contact form validation cases across the 4-page site.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-tag">Route QA</span>
+                <span class="tech-tag">Bootstrap 5</span>
+                <span class="tech-tag">Form Testing</span>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  class="btn btn-outline-accent btn-sm"
+                  data-project-trigger
+                  data-title="Group 6 Portfolio Link &amp; Validation QA"
+                  data-category="Quality &amp; Integration"
+                  data-term="L&amp;T EduTech · Set 3, Project 2"
+                  data-summary="End-to-end verification across index.html, sourav.html, shristi.html, and jatin.html ensuring zero broken links and consistent UX."
+                  data-problem="Multi-page static websites frequently suffer from mismatched navbar links, broken relative asset paths, or inconsistent form rules."
+                  data-approach="Verified every navbar item, Team Switcher link, SVG asset path, modal trigger, and invalid-input scenario across all four pages."
+                  data-outcome="Zero 404 asset references and reliable interactive behavior on desktop and mobile viewports."
+                  data-tech="Browser DevTools, Cross-Page Routing, Form Edge-Case Testing"
+                  data-highlights="Tested 4-way navigation matrix across all pages|Verified clean placeholder handling for 26SCSE1010XXX|Confirmed dark/light theme persistence via localStorage">
+                  <i class="bi bi-arrows-fullscreen me-1" aria-hidden="true"></i>View Details
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Section -->
+    <section id="education" class="section-block section-alt">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <span class="section-eyebrow">04 / Academic Path</span>
+            <h2 class="section-heading mb-3">Education &amp; Milestones</h2>
+            <p class="text-secondary-custom">
+              First-year B.Tech CSE student at Galgotias University, Greater Noida, building strong foundations in computer networks, Linux environments, and backend logic.
+            </p>
+            <div class="surface-card p-3 mt-3">
+              <div class="small fw-bold text-accent mb-1">Coursework Highlights</div>
+              <ul class="small text-secondary-custom mb-0 ps-3">
+                <li>L&amp;T EduTech: IT World Essentials (Set 3)</li>
+                <li>Linux Command-Line &amp; Shell Scripting</li>
+                <li>Computer Networks &amp; Internet Protocols</li>
+                <li>Programming &amp; Backend Data Validation</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="surface-card p-4">
+              <div class="timeline-list">
+                <div class="timeline-node">
+                  <div class="d-flex flex-wrap justify-content-between gap-2">
+                    <h3 class="h6 fw-bold mb-1">B.Tech in Computer Science &amp; Engineering</h3>
+                    <span class="tech-tag">2026 – 2030</span>
+                  </div>
+                  <div class="small fw-semibold text-accent mb-1">Galgotias University, Greater Noida</div>
+                  <p class="small text-muted-custom mb-0">
+                    Enrollment ID: <code data-pending-enrollment-display>26SCSE1010XXX</code> (Enrollment Pending — editable placeholder ready for official ID). Focusing on networks, Linux, and backend systems.
+                  </p>
+                </div>
+
+                <div class="timeline-node">
+                  <div class="d-flex flex-wrap justify-content-between gap-2">
+                    <h3 class="h6 fw-bold mb-1">L&amp;T EduTech — IT World Essentials</h3>
+                    <span class="tech-tag">Set 3 · Project 2</span>
+                  </div>
+                  <div class="small fw-semibold text-accent mb-1">Group 6 QA &amp; Integration Lead</div>
+                  <p class="small text-muted-custom mb-0">
+                    Authored Member 4&rsquo;s portfolio page and verified navigation, modal hydration, and form validation across the entire Group 6 website.
+                  </p>
+                </div>
+
+                <div class="timeline-node">
+                  <div class="d-flex flex-wrap justify-content-between gap-2">
+                    <h3 class="h6 fw-bold mb-1">Linux &amp; Networking Labs</h3>
+                    <span class="tech-tag">Ongoing · 2026</span>
+                  </div>
+                  <div class="small fw-semibold text-accent mb-1">Hands-On Practice</div>
+                  <p class="small text-muted-custom mb-0">
+                    Practicing Bash diagnostics, CIDR subnetting, and HTTP/JSON request handling in local Linux environments.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-block">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <span class="section-eyebrow">05 / Get in Touch</span>
+            <h2 class="section-heading mb-3">Connect with Jatin</h2>
+            <p class="text-secondary-custom mb-4">
+              Happy to team up on networking labs, Linux automation scripts, and backend API fundamentals.
+            </p>
+
+            <div class="surface-card p-4">
+              <div class="d-flex align-items-start gap-3 mb-3">
+                <div class="icon-box"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i></div>
+                <div>
+                  <div class="small text-muted-custom">Institution</div>
+                  <div class="fw-semibold">Galgotias University, Greater Noida</div>
+                </div>
+              </div>
+              <div class="d-flex align-items-start gap-3 mb-3">
+                <div class="icon-box"><i class="bi bi-hash" aria-hidden="true"></i></div>
+                <div>
+                  <div class="small text-muted-custom">Enrollment Number</div>
+                  <div class="fw-semibold font-mono">
+                    <span data-pending-enrollment-display>26SCSE1010XXX</span>
+                    <span class="small text-muted-custom fw-normal">(Pending)</span>
+                  </div>
+                </div>
+              </div>
+              <div class="d-flex align-items-start gap-3">
+                <div class="icon-box"><i class="bi bi-envelope-at-fill" aria-hidden="true"></i></div>
+                <div>
+                  <div class="small text-muted-custom">Academic Email (Group 6)</div>
+                  <div class="fw-semibold">jatin.sharma.cse26@galgotiasuniversity.ac.in</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="surface-card p-4">
+              <div id="contactSuccessAlert" class="alert alert-success d-none mb-4" role="status" aria-live="polite">
+                <div class="fw-bold mb-1"><i class="bi bi-check-circle-fill me-2" aria-hidden="true"></i>Message Validated &amp; Ready!</div>
+                <div id="contactSuccessDetails" class="small mb-0"></div>
+              </div>
+
+              <form id="contactForm" data-member-name="Jatin Sharma" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="contactName" class="form-label fw-semibold small">Your Name</label>
+                    <input type="text" class="form-control" id="contactName" placeholder="e.g. Rohan Mehta" required />
+                    <div class="invalid-feedback">Please enter your full name (at least 2 letters).</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="contactEmail" class="form-label fw-semibold small">Email Address</label>
+                    <input type="email" class="form-control" id="contactEmail" placeholder="name@example.com" required />
+                    <div class="invalid-feedback">Please provide a valid email address.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="contactTopic" class="form-label fw-semibold small">Topic</label>
+                    <select class="form-select" id="contactTopic" required>
+                      <option value="">Choose a conversation topic...</option>
+                      <option value="networks">Computer Networks &amp; Subnetting</option>
+                      <option value="linux">Linux Shell Scripting</option>
+                      <option value="backend">Backend Logic &amp; Validation</option>
+                      <option value="lt-project">L&amp;T EduTech Group 6 Review</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a topic.</div>
+                  </div>
+                  <div class="col-12">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <label for="contactMessage" class="form-label fw-semibold small mb-1">Message</label>
+                      <span id="messageCharCount" class="small text-muted-custom font-mono">0 / 500 characters</span>
+                    </div>
+                    <textarea class="form-control" id="contactMessage" rows="4" maxlength="500" placeholder="Write at least 15 characters about your networking or Linux question..." required></textarea>
+                    <div class="invalid-feedback">Please write a message between 15 and 500 characters.</div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="contactConsent" required />
+                      <label class="form-check-label small text-secondary-custom" for="contactConsent">
+                        I understand this is a static portfolio demo with client-side JavaScript validation.
+                      </label>
+                      <div class="invalid-feedback">Please confirm before submitting.</div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-accent px-4 py-2">
+                      <i class="bi bi-send-fill me-2" aria-hidden="true"></i>Send Message
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Member Pager -->
+        <div class="member-pager mt-5 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-3 no-print">
+          <div>
+            <span class="small text-muted-custom d-block">Viewing Profile 4 of 4</span>
+            <strong>Jatin Sharma · Group 6</strong>
+          </div>
+          <div class="d-flex gap-2">
+            <a href="shristi.html" class="btn btn-outline-secondary btn-sm">
+              <i class="bi bi-arrow-left me-1" aria-hidden="true"></i>Prev: Shristi
+            </a>
+            <a href="index.html" class="btn btn-accent btn-sm">
+              Back to Start: Chandan<i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Project Detail Modal -->
+  <div class="modal fade" id="projectDetailModal" tabindex="-1" aria-labelledby="modalProjectTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <span id="modalProjectCategory" class="project-category-badge me-2">Category</span>
+            <span id="modalProjectTerm" class="small text-muted-custom font-mono">2026</span>
+            <h3 class="modal-title h5 fw-bold mt-2" id="modalProjectTitle">Project Title</h3>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close modal"></button>
+        </div>
+        <div class="modal-body">
+          <p id="modalProjectSummary" class="text-secondary-custom mb-3"></p>
+          <div class="row g-3 mb-3">
+            <div class="col-md-4">
+              <div class="surface-card p-3 h-100">
+                <div class="small fw-bold text-accent mb-1">Problem</div>
+                <p id="modalProjectProblem" class="small text-muted-custom mb-0"></p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="surface-card p-3 h-100">
+                <div class="small fw-bold text-accent mb-1">Approach</div>
+                <p id="modalProjectApproach" class="small text-muted-custom mb-0"></p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="surface-card p-3 h-100">
+                <div class="small fw-bold text-accent mb-1">Outcome</div>
+                <p id="modalProjectOutcome" class="small text-muted-custom mb-0"></p>
+              </div>
+            </div>
+          </div>
+          <div class="mb-3">
+            <div class="small fw-bold mb-2">Key Technical Highlights</div>
+            <ul id="modalProjectHighlights" class="small text-secondary-custom ps-3 mb-0"></ul>
+          </div>
+          <div>
+            <div class="small fw-bold mb-2">Technologies Used</div>
+            <div id="modalProjectTech" class="d-flex flex-wrap gap-1"></div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-3 align-items-center">
+        <div class="col-md-6">
+          <div class="d-flex align-items-center gap-2 mb-1">
+            <img src="assets/logo-g6.svg" alt="" width="24" height="24" />
+            <strong>Group 6 · B.Tech CSE (2026)</strong>
+          </div>
+          <p class="small text-muted-custom mb-0">
+            Galgotias University, Greater Noida · L&amp;T EduTech &ldquo;IT World Essentials — Set 3, Project 2&rdquo;
+          </p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <div class="d-flex flex-wrap justify-content-md-end gap-3 mb-1">
+            <a class="footer-link" href="index.html">Chandan</a>
+            <a class="footer-link" href="sourav.html">Sourav</a>
+            <a class="footer-link" href="shristi.html">Shristi</a>
+            <a class="footer-link fw-semibold" href="jatin.html">Jatin</a>
+            <a class="footer-link" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

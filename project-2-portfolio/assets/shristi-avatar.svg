@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Shristi Singh Avatar">
+  <defs>
+    <linearGradient id="bgShristi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ede9fe"/>
+      <stop offset="100%" stop-color="#fbcfe8"/>
+    </linearGradient>
+    <linearGradient id="shirtShristi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="36" fill="url(#bgShristi)"/>
+  <!-- CAD isometric cube decoration -->
+  <g opacity="0.28" stroke="#4f46e5" stroke-width="1.6" fill="none">
+    <polygon points="42,26 60,36 60,56 42,66 24,56 24,36"/>
+    <polyline points="24,36 42,46 60,36"/>
+    <line x1="42" y1="46" x2="42" y2="66"/>
+  </g>
+  <!-- CAD / Pen badge -->
+  <g transform="translate(166, 26)">
+    <rect width="48" height="34" rx="8" fill="#1e1b4b"/>
+    <polygon points="24,9 35,23 24,27 13,23" fill="none" stroke="#c084fc" stroke-width="2"/>
+    <circle cx="24" cy="18" r="2.2" fill="#f472b6"/>
+  </g>
+  <!-- Back hair -->
+  <path d="M64 102c0-38 24-62 56-62s56 24 56 62v58c0 12-10 22-22 22H86c-12 0-22-10-22-22v-58z" fill="#1e1b4b"/>
+  <!-- Shoulders -->
+  <path d="M44 240c6-42 36-62 76-62s70 20 76 62H44z" fill="url(#shirtShristi)"/>
+  <path d="M98 178c6 12 14 18 22 18s16-6 22-18" fill="none" stroke="#ddd6fe" stroke-width="3" stroke-linecap="round"/>
+  <!-- Neck -->
+  <rect x="105" y="148" width="30" height="32" rx="13" fill="#e5ad88"/>
+  <!-- Head -->
+  <rect x="76" y="58" width="88" height="100" rx="44" fill="#f0ba95"/>
+  <!-- Front hair sweep -->
+  <path d="M74 96c2-28 22-44 46-44 26 0 44 16 46 44-12-14-26-22-46-22-18 0-34 8-46 22z" fill="#1e1b4b"/>
+  <!-- Eyes -->
+  <circle cx="100" cy="109" r="3.8" fill="#0f172a"/>
+  <circle cx="140" cy="109" r="3.8" fill="#0f172a"/>
+  <circle cx="101.2" cy="107.6" r="1.2" fill="#ffffff"/>
+  <circle cx="141.2" cy="107.6" r="1.2" fill="#ffffff"/>
+  <!-- Brows -->
+  <path d="M89 95c6-3 14-3 19 0M132 95c5-3 13-3 19 0" stroke="#1e1b4b" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+  <!-- Smile -->
+  <path d="M107 132c7 6 19 6 26 0" stroke="#9a3412" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+</svg>

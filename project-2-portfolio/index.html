@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-accent="cobalt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chandan Kumar — Group 6 Portfolio | Galgotias University B.Tech CSE</title>
+  <meta name="description" content="Personal portfolio of Chandan Kumar (26SCSE1010422), B.Tech CSE 1st Year (2026) at Galgotias University, Greater Noida. Focus: Systems Programming in C, Data Structures & CLI Utilities." />
+  <script>
+    (function () {
+      var t = localStorage.getItem("g6_portfolio_theme") || "light";
+      var a = localStorage.getItem("g6_portfolio_accent") || "cobalt";
+      document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.setAttribute("data-accent", a);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-default-accent="cobalt">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+  <!-- Shared Responsive Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top site-navbar" aria-label="Primary navigation">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="assets/logo-g6.svg" alt="Group 6 emblem" width="34" height="34" />
+        <span>Group 6 <span class="text-muted-custom fw-normal">| CSE &rsquo;26</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Academic</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Members (4)
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item active" href="index.html">1. Chandan Kumar (26SCSE1010422)</a></li>
+              <li><a class="dropdown-item" href="sourav.html">2. Sourav Kumar (26SCSE1010504)</a></li>
+              <li><a class="dropdown-item" href="shristi.html">3. Shristi Singh (26SCSE1010382)</a></li>
+              <li><a class="dropdown-item" href="jatin.html">4. Jatin Sharma (26SCSE1010XXX)</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-2 flex-wrap no-print">
+          <div class="accent-picker" role="group" aria-label="Accent color theme">
+            <button type="button" class="accent-dot" data-set-accent="cobalt" title="Cobalt Blue" aria-label="Cobalt accent"></button>
+            <button type="button" class="accent-dot" data-set-accent="teal" title="Ocean Teal" aria-label="Teal accent"></button>
+            <button type="button" class="accent-dot" data-set-accent="violet" title="Indigo Violet" aria-label="Violet accent"></button>
+            <button type="button" class="accent-dot" data-set-accent="emerald" title="Forest Emerald" aria-label="Emerald accent"></button>
+          </div>
+          <button type="button" id="themeToggleBtn" class="theme-toggle-btn">
+            <i id="themeToggleIcon" class="bi bi-moon-stars-fill" aria-hidden="true"></i>
+            <span id="themeToggleLabel">Dark</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Shared Team Switcher Bar -->
+  <div class="team-switcher-bar" role="navigation" aria-label="Group 6 Team Switcher">
+    <div class="container">
+      <div class="team-switcher-scroll">
+        <a href="index.html" class="team-pill active" aria-current="page">
+          <img src="assets/chandan-avatar.svg" alt="" class="team-pill-avatar" />
+          <span class="team-pill-meta">
+            <span class="team-pill-name">Chandan Kumar</span>
+            <span class="team-pill-id">26SCSE1010422 · Systems &amp; C</span>
+          </span>
+        </a>
+        <a href="sourav.html" class="team-pill">
+          <img src="assets/sourav-avatar.svg" alt="" class="team-pill-avatar" />
+          <span class="team-pill-meta">
+            <span class="team-pill-name">Sourav Kumar</span>
+            <span class="team-pill-id">26SCSE1010504 · Front-End UI</span>
+          </span>
+        </a>
+        <a href="shristi.html" class="team-pill">
+          <img src="assets/shristi-avatar.svg" alt="" class="team-pill-avatar" />
+          <span class="team-pill-meta">
+            <span class="team-pill-name">Shristi Singh</span>
+            <span class="team-pill-id">26SCSE1010382 · CAD &amp; Algo</span>
+          </span>
+        </a>
+        <a href="jatin.html" class="team-pill">
+          <img src="assets/jatin-avatar.svg" alt="" class="team-pill-avatar" />
+          <span class="team-pill-meta">
+            <span class="team-pill-name">Jatin Sharma</span>
+            <span class="team-pill-id">26SCSE1010XXX · Networks</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- Hero Section -->
+    <header class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-8">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+              <span class="hero-badge">
+                <i class="bi bi-terminal-fill" aria-hidden="true"></i>
+                Member 1 of 4 · Group 6
+              </span>
+              <span class="tech-tag">L&amp;T EduTech · IT World Essentials (Set 3, Project 2)</span>
+            </div>
+
+            <h1 class="hero-title mb-3">Chandan Kumar</h1>
+            <p class="hero-lead mb-4">
+              First-year <strong>B.Tech Computer Science &amp; Engineering</strong> undergraduate at
+              <strong>Galgotias University, Greater Noida</strong> (Batch 2026), focusing on
+              <strong>Systems Programming in C, Data Structures &amp; CLI Utilities</strong>.
+            </p>
+
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-4">
+              <div class="enrollment-pill">
+                <i class="bi bi-person-badge text-accent" aria-hidden="true"></i>
+                <span class="text-muted-custom">Enrollment:</span>
+                <strong id="chandanEnrollment" class="enrollment-code">26SCSE1010422</strong>
+                <button type="button" class="btn btn-sm btn-link p-0 ms-1 text-decoration-none" data-copy-enrollment="26SCSE1010422" data-copy-target="#chandanEnrollment" aria-label="Copy enrollment number">
+                  <i class="bi bi-clipboard"></i>
+                </button>
+              </div>
+              <div class="enrollment-pill">
+                <i class="bi bi-geo-alt text-accent" aria-hidden="true"></i>
+                <span>Greater Noida, UP</span>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2 no-print">
+              <a href="#projects" class="btn btn-accent px-4 py-2">
+                <i class="bi bi-folder2-open me-2" aria-hidden="true"></i>Explore Projects
+              </a>
+              <a href="#contact" class="btn btn-outline-accent px-4 py-2">
+                <i class="bi bi-envelope me-2" aria-hidden="true"></i>Contact Chandan
+              </a>
+              <button type="button" class="btn btn-outline-secondary px-3 py-2" data-action="print-profile">
+                <i class="bi bi-printer me-1" aria-hidden="true"></i>Print Profile
+              </button>
+            </div>
+          </div>
+
+          <div class="col-lg-4 text-center">
+            <div class="avatar-frame">
+              <img src="assets/chandan-avatar.svg" alt="Illustrated portrait avatar of Chandan Kumar" />
+              <div class="avatar-status-chip">
+                <i class="bi bi-cpu-fill text-accent me-1" aria-hidden="true"></i>C &amp; Data Structures
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Stats Strip -->
+        <div class="row g-3 mt-4 pt-2">
+          <div class="col-6 col-md-3">
+            <div class="stats-card">
+              <div class="stats-label">Primary Focus</div>
+              <div class="stats-value">Systems in C &amp; DSA</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stats-card">
+              <div class="stats-label">Academic Cohort</div>
+              <div class="stats-value">1st Year · Joined 2026</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stats-card">
+              <div class="stats-label">Core Toolchain</div>
+              <div class="stats-value">GCC, Git, CLI, HTML5</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stats-card">
+              <div class="stats-label">Group 6 Role</div>
+              <div class="stats-value">Architecture &amp; Index Lead</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section-block">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-6">
+            <span class="section-eyebrow">01 / Profile Summary</span>
+            <h2 class="section-heading mb-3">Building Reliable Foundations Close to the Machine</h2>
+            <p class="text-secondary-custom">
+              I started my B.Tech in Computer Science &amp; Engineering at Galgotias University in 2026 with a curiosity about how software works underneath high-level abstractions. Writing structured programs in C has trained me to think carefully about memory layout, pointers, file descriptors, and deterministic edge-case handling.
+            </p>
+            <p class="text-secondary-custom mb-0">
+              Alongside foundational data structures and command-line utilities, I am completing the L&amp;T EduTech <em>IT World Essentials</em> track—applying semantic HTML5, responsive Bootstrap 5 layouts, and modular JavaScript to present technical work cleanly on the web.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="surface-card p-3 h-100">
+                  <div class="icon-box mb-3"><i class="bi bi-memory" aria-hidden="true"></i></div>
+                  <h3 class="h6 fw-bold">Memory-Aware C Code</h3>
+                  <p class="small text-muted-custom mb-0">
+                    Practicing explicit dynamic allocation, pointer arithmetic, and leak-free cleanup in C99/C11 labs.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="surface-card p-3 h-100">
+                  <div class="icon-box mb-3"><i class="bi bi-diagram-3" aria-hidden="true"></i></div>
+                  <h3 class="h6 fw-bold">Data Structures</h3>
+                  <p class="small text-muted-custom mb-0">
+                    Implementing linked lists, stacks, queues, and searching/sorting algorithms from first principles.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="surface-card p-3 h-100">
+                  <div class="icon-box mb-3"><i class="bi bi-terminal" aria-hidden="true"></i></div>
+                  <h3 class="h6 fw-bold">CLI Utility Design</h3>
+                  <p class="small text-muted-custom mb-0">
+                    Designing clean flag-driven terminal tools with structured exit codes, file I/O, and helpful usage menus.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="surface-card p-3 h-100">
+                  <div class="icon-box mb-3"><i class="bi bi-git" aria-hidden="true"></i></div>
+                  <h3 class="h6 fw-bold">Team Collaboration</h3>
+                  <p class="small text-muted-custom mb-0">
+                    Coordinating Group 6&rsquo;s shared HTML/CSS/JS conventions and responsive navigation architecture.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-block section-alt">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+          <div>
+            <span class="section-eyebrow">02 / Technical Matrix</span>
+            <h2 class="section-heading mb-1">Skills &amp; Proficiency</h2>
+            <p class="text-muted-custom mb-0">Filter by engineering domain to inspect core competencies.</p>
+          </div>
+          <span id="skillsVisibleCount" class="tech-tag">Showing 6 of 6 skills</span>
+        </div>
+
+        <div id="skillsFilterGroup" class="d-flex flex-wrap gap-2 mb-4" role="group" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-skill-filter="all" aria-pressed="true">All Skills</button>
+          <button type="button" class="filter-btn" data-skill-filter="systems" aria-pressed="false">Systems &amp; C</button>
+          <button type="button" class="filter-btn" data-skill-filter="dsa" aria-pressed="false">Data Structures</button>
+          <button type="button" class="filter-btn" data-skill-filter="tools" aria-pressed="false">CLI &amp; Web Tools</button>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="systems">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">C Programming (C99 / C11)</h3>
+                <span class="project-category-badge">88%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Pointers, structs, modular headers, binary/text file I/O, and GCC warning flags.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="C Programming proficiency" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 88%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="dsa">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">Data Structures &amp; Algorithms</h3>
+                <span class="project-category-badge">84%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Arrays, linked lists, stacks, queues, recursion, and sorting complexity analysis.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="Data Structures proficiency" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 84%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="systems,tools">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">CLI Utilities &amp; File Parsing</h3>
+                <span class="project-category-badge">82%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Argument parsing with <code>argc/argv</code>, CSV/record parsers, and formatted terminal output.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="CLI Utilities proficiency" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 82%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="systems,dsa">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">Debugging &amp; Memory Safety</h3>
+                <span class="project-category-badge">78%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Tracing segfaults, bounds checking, GDB basics, and static compiler diagnostics.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="Debugging proficiency" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 78%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="tools">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">Git &amp; Version Control</h3>
+                <span class="project-category-badge">80%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Branching, clean commit messages, resolving merge conflicts across team pages.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="Git proficiency" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 80%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 skill-item" data-skill-category="tools">
+            <div class="surface-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h6 fw-bold mb-0">HTML5, CSS3 &amp; Bootstrap 5</h3>
+                <span class="project-category-badge">76%</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Semantic structure, responsive grid layouts, and accessible UI components.</p>
+              <div class="progress skill-progress" role="progressbar" aria-label="HTML5 CSS3 Bootstrap proficiency" aria-valuenow="76" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 76%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p id="skillsEmptyState" class="text-muted-custom mt-3 d-none">No skills match the selected category.</p>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-block">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+          <div>
+            <span class="section-eyebrow">03 / Engineering Work</span>
+            <h2 class="section-heading mb-1">Featured Projects</h2>
+            <p class="text-muted-custom mb-0">Select any project to inspect its architecture, problem statement, and technical takeaways.</p>
+          </div>
+          <span id="projectsVisibleCount" class="tech-tag">Showing 4 of 4 projects</span>
+        </div>
+
+        <div id="projectsFilterGroup" class="d-flex flex-wrap gap-2 mb-4" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-project-filter="all" aria-pressed="true">All Projects</button>
+          <button type="button" class="filter-btn" data-project-filter="c-systems" aria-pressed="false">C Systems</button>
+          <button type="button" class="filter-btn" data-project-filter="dsa" aria-pressed="false">Algorithms</button>
+          <button type="button" class="filter-btn" data-project-filter="web" aria-pressed="false">Web &amp; Group</button>
+        </div>
+
+        <div class="row g-4">
+          <!-- Project 1 -->
+          <div class="col-md-6 project-item" data-project-category="c-systems">
+            <article class="surface-card interactive-card p-4 h-100 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+                <span class="project-category-badge">C Systems</span>
+                <span class="small text-muted-custom font-mono">Sem 1 · 2026</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">CLI Student Record &amp; Grade Manager</h3>
+              <p class="text-secondary-custom small mb-3 flex-grow-1">
+                Menu-driven and flag-compatible C utility that stores, searches, updates, and exports student enrollment records using binary file persistence.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-tag">C99</span>
+                <span class="tech-tag">Binary File I/O</span>
+                <span class="tech-tag">Structs</span>
+                <span class="tech-tag">Binary Search</span>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  class="btn btn-outline-accent btn-sm"
+                  data-project-trigger
+                  data-title="CLI Student Record &amp; Grade Manager"
+                  data-category="C Systems"
+                  data-term="B.Tech CSE Sem 1 · 2026"
+                  data-summary="A lightweight command-line record database written in C to manage student enrollments, marks, and GPA calculations without external dependencies."
+                  data-problem="Managing hundreds of student records in plain text files often leads to brittle parsing errors and slow linear scans."
+                  data-approach="Designed fixed-width C structs serialized to binary storage with an in-memory sorted index for O(log n) enrollment lookup."
+                  data-outcome="Eliminated CSV parsing bugs and achieved sub-millisecond lookup across 1,000+ test records with clean memory teardown."
+                  data-tech="C99, stdio.h, Binary Files, QuickSort, Binary Search, GCC"
+                  data-highlights="Implemented safe bounded string input to prevent buffer overflows|Added export-to-CSV command for spreadsheet reporting|Verified zero unfreed heap allocations during stress tests">
+                  <i class="bi bi-arrows-fullscreen me-1" aria-hidden="true"></i>View Details
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-md-6 project-item" data-project-category="dsa">
+            <article class="surface-card interactive-card p-4 h-100 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+                <span class="project-category-badge">Algorithms</span>
+                <span class="small text-muted-custom font-mono">Sem 1 · 2026</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Sorting &amp; Search Benchmark CLI</h3>
+              <p class="text-secondary-custom small mb-3 flex-grow-1">
+                Terminal benchmarking suite comparing Bubble, Insertion, Merge, and Quick Sort across sorted, reverse, and randomized integer arrays.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-tag">C</span>
+                <span class="tech-tag">time.h</span>
+                <span class="tech-tag">Merge Sort</span>
+                <span class="tech-tag">Big-O Analysis</span>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  class="btn btn-outline-accent btn-sm"
+                  data-project-trigger
+                  data-title="Sorting &amp; Search Benchmark CLI"
+                  data-category="Algorithms &amp; DSA"
+                  data-term="B.Tech CSE Sem 1 · 2026"
+                  data-summary="Empirical performance harness in C that counts comparisons, swaps, and wall-clock execution time for foundational sorting algorithms."
+                  data-problem="Textbook Big-O notation can feel abstract until you observe how quadratic vs. O(n log n) algorithms behave as input size scales."
+                  data-approach="Built modular algorithm implementations behind a unified function-pointer interface and timed runs across sizes from 100 to 50,000 elements."
+                  data-outcome="Produced clear ASCII comparison tables showing crossover points and worst-case pivot pitfalls in naive Quick Sort."
+                  data-tech="C, Function Pointers, clock(), Dynamic Arrays, ASCII Tables"
+                  data-highlights="Tracked exact comparison and swap counts alongside runtime|Tested nearly-sorted, random, and descending datasets|Used median-of-three pivot optimization to avoid O(n²) degradation">
+                  <i class="bi bi-arrows-fullscreen me-1" aria-hidden="true"></i>View Details
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col-md-6 project-item" data-project-category="c-systems">
+            <article class="surface-card interactive-card p-4 h-100 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+                <span class="project-category-badge">C Systems</span>
+                <span class="small text-muted-custom font-mono">2026</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">TextStat &amp; Log Line Inspector</h3>
+              <p class="text-secondary-custom small mb-3 flex-grow-1">
+                Fast CLI utility inspired by UNIX <code>wc</code> and <code>grep</code> that reports line, word, byte counts, and keyword occurrences with line numbers.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-tag">C</span>
+                <span class="tech-tag">argc/argv</span>
+                <span class="tech-tag">String Parsing</span>
+                <span class="tech-tag">CLI Flags</span>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  class="btn btn-outline-accent btn-sm"
+                  data-project-trigger
+                  data-title="TextStat &amp; Log Line Inspector"
+                  data-category="C Systems"
+                  data-term="Independent Practice · 2026"
+                  data-summary="Stream-oriented text inspection tool written in standard C supporting multiple file arguments and case-insensitive substring matching."
+                  data-problem="Inspecting large lab output files manually for warnings or line counts slows down debugging cycles."
+                  data-approach="Processed files line-by-line via buffered fgets streams so memory footprint stays constant regardless of file size."
+                  data-outcome="Built a single-binary CLI supporting -l, -w, -i, and --help flags with POSIX-style exit statuses."
+                  data-tech="Standard C, Buffered I/O, CLI Flag Parsing, Exit Codes"
+                  data-highlights="Constant-memory line streaming for large text files|Supports piping from stdin as well as file paths|Clean error messages to stderr on unreadable files">
+                  <i class="bi bi-arrows-fullscreen me-1" aria-hidden="true"></i>View Details
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="col-md-6 project-item" data-project-category="web">
+            <article class="surface-card interactive-card p-4 h-100 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+                <span class="project-category-badge">Web &amp; Group</span>
+                <span class="small text-muted-custom font-mono">L&amp;T EduTech · Set 3</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Group 6 Multi-Page Portfolio Hub</h3>
+              <p class="text-secondary-custom small mb-3 flex-grow-1">
+                Co-designed the 4-page Group 6 architecture linking Chandan, Sourav, Shristi, and Jatin through a unified navbar and Team Switcher bar.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">Bootstrap 5</span>
+                <span class="tech-tag">Vanilla JS</span>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  class="btn btn-outline-accent btn-sm"
+                  data-project-trigger
+                  data-title="Group 6 Multi-Page Portfolio Hub"
+                  data-category="Web &amp; Group Collaboration"
+                  data-term="L&amp;T EduTech · Set 3, Project 2"
+                  data-summary="Collaborative 4-page personal portfolio website built for IT World Essentials using Bootstrap 5 CDN, shared CSS tokens, and vanilla JavaScript."
+                  data-problem="Each member needed an authentic, distinct portfolio page while feeling like one cohesive Group 6 submission."
+                  data-approach="Standardized a shared stylesheet, persistent theme/accent storage, and a sticky Team Switcher bar across all four HTML documents."
+                  data-outcome="Delivered a responsive, print-ready, interactive multi-page experience with zero build tooling required."
+                  data-tech="HTML5, CSS3 Variables, Bootstrap 5.3, Vanilla JS, SVG"
+                  data-highlights="Seamless switching across all 4 student profiles|Persistent Dark/Light theme and 4 accent palettes|Accessible modal details and client-side form validation">
+                  <i class="bi bi-arrows-fullscreen me-1" aria-hidden="true"></i>View Details
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic & Coursework Section -->
+    <section id="education" class="section-block section-alt">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <span class="section-eyebrow">04 / Academic Path</span>
+            <h2 class="section-heading mb-3">Education &amp; Milestones</h2>
+            <p class="text-secondary-custom">
+              Currently in my first year of B.Tech CSE at Galgotias University, Greater Noida, combining university engineering fundamentals with industry-oriented L&amp;T EduTech modules.
+            </p>
+            <div class="surface-card p-3 mt-3">
+              <div class="small fw-bold text-accent mb-1">Coursework Highlights</div>
+              <ul class="small text-secondary-custom mb-0 ps-3">
+                <li>Programming for Problem Solving in C</li>
+                <li>L&amp;T EduTech: IT World Essentials (Set 3)</li>
+                <li>Engineering Mathematics &amp; Discrete Logic</li>
+                <li>Linux Command-Line &amp; Version Control Basics</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="surface-card p-4">
+              <div class="timeline-list">
+                <div class="timeline-node">
+                  <div class="d-flex flex-wrap justify-content-between gap-2">
+                    <h3 class="h6 fw-bold mb-1">B.Tech in Computer Science &amp; Engineering</h3>
+                    <span class="tech-tag">2026 – 2030</span>
+                  </div>
+                  <div class="small fw-semibold text-accent mb-1">Galgotias University, Greater Noida</div>
+                  <p class="small text-muted-custom mb-0">
+                    Enrollment ID: <code>26SCSE1010422</code>. Focusing on C systems programming, algorithmic problem solving, and collaborative lab engineering as part of Group 6.
+                  </p>
+                </div>
+
+                <div class="timeline-node">
+                  <div class="d-flex flex-wrap justify-content-between gap-2">
+                    <h3 class="h6 fw-bold mb-1">L&amp;T EduTech — IT World Essentials</h3>
+                    <span class="tech-tag">Set 3 · Project 2</span>
+                  </div>
+                  <div class="small fw-semibold text-accent mb-1">Personal Portfolio Website Track</div>
+                  <p class="small text-muted-custom mb-0">
+                    Completed hands-on web foundations covering semantic HTML5, responsive CSS3/Bootstrap 5 layouts, and interactive DOM scripting in vanilla JavaScript.
+                  </p>
+                </div>
+
+                <div class="timeline-node">
+                  <div class="d-flex flex-wrap justify-content-between gap-2">
+                    <h3 class="h6 fw-bold mb-1">CLI &amp; Data Structures Self-Study</h3>
+                    <span class="tech-tag">Ongoing · 2026</span>
+                  </div>
+                  <div class="small fw-semibold text-accent mb-1">Systems Practice</div>
+                  <p class="small text-muted-custom mb-0">
+                    Building small, testable C command-line programs every week to sharpen pointer fluency and algorithmic reasoning.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-block">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <span class="section-eyebrow">05 / Get in Touch</span>
+            <h2 class="section-heading mb-3">Connect with Chandan</h2>
+            <p class="text-secondary-custom mb-4">
+              Open to collaborating on C/DSA study sessions, open-source CLI utilities, and first-year university hackathons.
+            </p>
+
+            <div class="surface-card p-4">
+              <div class="d-flex align-items-start gap-3 mb-3">
+                <div class="icon-box"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i></div>
+                <div>
+                  <div class="small text-muted-custom">Institution</div>
+                  <div class="fw-semibold">Galgotias University, Greater Noida</div>
+                </div>
+              </div>
+              <div class="d-flex align-items-start gap-3 mb-3">
+                <div class="icon-box"><i class="bi bi-hash" aria-hidden="true"></i></div>
+                <div>
+                  <div class="small text-muted-custom">Enrollment Number</div>
+                  <div class="fw-semibold font-mono">26SCSE1010422</div>
+                </div>
+              </div>
+              <div class="d-flex align-items-start gap-3">
+                <div class="icon-box"><i class="bi bi-envelope-at-fill" aria-hidden="true"></i></div>
+                <div>
+                  <div class="small text-muted-custom">Academic Email (Group 6)</div>
+                  <div class="fw-semibold">chandan.26scse1010422@galgotiasuniversity.ac.in</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="surface-card p-4">
+              <div id="contactSuccessAlert" class="alert alert-success d-none mb-4" role="status" aria-live="polite">
+                <div class="fw-bold mb-1"><i class="bi bi-check-circle-fill me-2" aria-hidden="true"></i>Message Validated &amp; Ready!</div>
+                <div id="contactSuccessDetails" class="small mb-0"></div>
+              </div>
+
+              <form id="contactForm" data-member-name="Chandan Kumar" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="contactName" class="form-label fw-semibold small">Your Name</label>
+                    <input type="text" class="form-control" id="contactName" placeholder="e.g. Aarav Verma" required />
+                    <div class="invalid-feedback">Please enter your full name (at least 2 letters).</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="contactEmail" class="form-label fw-semibold small">Email Address</label>
+                    <input type="email" class="form-control" id="contactEmail" placeholder="name@example.com" required />
+                    <div class="invalid-feedback">Please provide a valid email address.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="contactTopic" class="form-label fw-semibold small">Topic</label>
+                    <select class="form-select" id="contactTopic" required>
+                      <option value="">Choose a conversation topic...</option>
+                      <option value="c-dsa">C Programming &amp; DSA Collaboration</option>
+                      <option value="cli-project">CLI Utility Feedback</option>
+                      <option value="lt-project">L&amp;T EduTech Group 6 Review</option>
+                      <option value="hackathon">Hackathon / Study Group</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a topic.</div>
+                  </div>
+                  <div class="col-12">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <label for="contactMessage" class="form-label fw-semibold small mb-1">Message</label>
+                      <span id="messageCharCount" class="small text-muted-custom font-mono">0 / 500 characters</span>
+                    </div>
+                    <textarea class="form-control" id="contactMessage" rows="4" maxlength="500" placeholder="Write at least 15 characters about your project or question..." required></textarea>
+                    <div class="invalid-feedback">Please write a message between 15 and 500 characters.</div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="contactConsent" required />
+                      <label class="form-check-label small text-secondary-custom" for="contactConsent">
+                        I understand this is a static portfolio demo with client-side JavaScript validation.
+                      </label>
+                      <div class="invalid-feedback">Please confirm before submitting.</div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-accent px-4 py-2">
+                      <i class="bi bi-send-fill me-2" aria-hidden="true"></i>Send Message
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Member Pager -->
+        <div class="member-pager mt-5 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-3 no-print">
+          <div>
+            <span class="small text-muted-custom d-block">Viewing Profile 1 of 4</span>
+            <strong>Chandan Kumar · Group 6</strong>
+          </div>
+          <div class="d-flex gap-2">
+            <a href="jatin.html" class="btn btn-outline-secondary btn-sm">
+              <i class="bi bi-arrow-left me-1" aria-hidden="true"></i>Prev: Jatin
+            </a>
+            <a href="sourav.html" class="btn btn-accent btn-sm">
+              Next: Sourav Kumar<i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Project Detail Modal -->
+  <div class="modal fade" id="projectDetailModal" tabindex="-1" aria-labelledby="modalProjectTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <span id="modalProjectCategory" class="project-category-badge me-2">Category</span>
+            <span id="modalProjectTerm" class="small text-muted-custom font-mono">2026</span>
+            <h3 class="modal-title h5 fw-bold mt-2" id="modalProjectTitle">Project Title</h3>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close modal"></button>
+        </div>
+        <div class="modal-body">
+          <p id="modalProjectSummary" class="text-secondary-custom mb-3"></p>
+          <div class="row g-3 mb-3">
+            <div class="col-md-4">
+              <div class="surface-card p-3 h-100">
+                <div class="small fw-bold text-accent mb-1">Problem</div>
+                <p id="modalProjectProblem" class="small text-muted-custom mb-0"></p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="surface-card p-3 h-100">
+                <div class="small fw-bold text-accent mb-1">Approach</div>
+                <p id="modalProjectApproach" class="small text-muted-custom mb-0"></p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="surface-card p-3 h-100">
+                <div class="small fw-bold text-accent mb-1">Outcome</div>
+                <p id="modalProjectOutcome" class="small text-muted-custom mb-0"></p>
+              </div>
+            </div>
+          </div>
+          <div class="mb-3">
+            <div class="small fw-bold mb-2">Key Technical Highlights</div>
+            <ul id="modalProjectHighlights" class="small text-secondary-custom ps-3 mb-0"></ul>
+          </div>
+          <div>
+            <div class="small fw-bold mb-2">Technologies Used</div>
+            <div id="modalProjectTech" class="d-flex flex-wrap gap-1"></div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-3 align-items-center">
+        <div class="col-md-6">
+          <div class="d-flex align-items-center gap-2 mb-1">
+            <img src="assets/logo-g6.svg" alt="" width="24" height="24" />
+            <strong>Group 6 · B.Tech CSE (2026)</strong>
+          </div>
+          <p class="small text-muted-custom mb-0">
+            Galgotias University, Greater Noida · L&amp;T EduTech &ldquo;IT World Essentials — Set 3, Project 2&rdquo;
+          </p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <div class="d-flex flex-wrap justify-content-md-end gap-3 mb-1">
+            <a class="footer-link fw-semibold" href="index.html">Chandan</a>
+            <a class="footer-link" href="sourav.html">Sourav</a>
+            <a class="footer-link" href="shristi.html">Shristi</a>
+            <a class="footer-link" href="jatin.html">Jatin</a>
+            <a class="footer-link" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
